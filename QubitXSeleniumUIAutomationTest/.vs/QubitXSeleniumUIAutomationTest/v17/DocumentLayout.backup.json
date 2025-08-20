@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests\\CDCFTests\\DCFAutomationTest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests\\CDCFTests\\DCFAutomationTest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\PageObjects\\CDCFPages\\CreateNewDCFPage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\PageObjects\\CDCFPages\\CreateNewDCFPage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\E2E_EquityTest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\E2E_EquityTest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1170,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d2f6510a-150a-4f3f-9d7c-8e38622d26f7}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d2f6510a-150a-4f3f-9d7c-8e38622d26f7}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateNewDCFPage.cs",
+              "DocumentMoniker": "C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\PageObjects\\CDCFPages\\CreateNewDCFPage.cs",
+              "RelativeDocumentMoniker": "QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\PageObjects\\CDCFPages\\CreateNewDCFPage.cs",
+              "ToolTip": "C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\PageObjects\\CDCFPages\\CreateNewDCFPage.cs",
+              "RelativeToolTip": "QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\PageObjects\\CDCFPages\\CreateNewDCFPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T05:23:01.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DCFAutomationTest.cs",
+              "DocumentMoniker": "C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests\\CDCFTests\\DCFAutomationTest.cs",
+              "RelativeDocumentMoniker": "QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests\\CDCFTests\\DCFAutomationTest.cs",
+              "ToolTip": "C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests\\CDCFTests\\DCFAutomationTest.cs",
+              "RelativeToolTip": "QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests\\CDCFTests\\DCFAutomationTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T05:22:53.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "E2E_EquityTest.cs",
+              "DocumentMoniker": "C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\E2E_EquityTest.cs",
+              "RelativeDocumentMoniker": "QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\E2E_EquityTest.cs",
+              "ToolTip": "C:\\Users\\TarunGarg\\Desktop\\QubitXSeleniumUIAutomationTest-Updated\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\E2E_EquityTest.cs",
+              "RelativeToolTip": "QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\E2E_EquityTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T05:19:12.279Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

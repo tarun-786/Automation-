@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\QubitXSeleniumUIAutomationTest",
+    "\\QubitXSeleniumUIAutomationTest\\Base",
+    "\\QubitXSeleniumUIAutomationTest\\Configuration",
+    "\\QubitXSeleniumUIAutomationTest\\PageObjects",
+    "\\QubitXSeleniumUIAutomationTest\\PageObjects\\CreditPages",
+    "\\QubitXSeleniumUIAutomationTest\\PageObjects\\EquityPages",
+    "\\QubitXSeleniumUIAutomationTest\\PageObjects\\MonitorPages",
+    "\\QubitXSeleniumUIAutomationTest\\Tests",
+    "\\QubitXSeleniumUIAutomationTest\\Tests\\Gx"
+  ],
+  "SelectedNode": "\\QubitXSeleniumUIAutomationTest.sln",
+  "PreviewInSolutionExplorer": false
+}

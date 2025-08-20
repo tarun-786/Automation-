@@ -1,0 +1,1233 @@
+10-06-2025 00:00:21 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:00:21 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 00:00:31 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 00:00:31 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 00:00:33 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:00:33 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 00:00:53 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 00:00:53 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 00:01:02 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 00:01:02 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 00:01:15 - Exception : Exception: at clickElement : element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 00:01:15 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 00:01:15 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 00:01:29 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 00:01:29 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 00:01:45 - Information : Ending  AddLineItemBySearching method
+10-06-2025 00:01:45 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 00:02:19 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 00:02:19 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 00:02:19 - Information : Staringing clickOnAddButton method
+10-06-2025 00:02:19 - Information : Ending clickOnAddButton method
+10-06-2025 00:02:25 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 00:02:25 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 00:02:31 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 00:02:31 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 00:02:36 - Information : Staringing clickOnAddButton method
+10-06-2025 00:02:36 - Information : Ending clickOnAddButton method
+10-06-2025 00:03:40 - Exception : Exception occuered in validateAdding73ValueLineItem() actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='line-details']/h4[normalize-space()='Cash*']"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+10-06-2025 00:03:40 - Information : Starting Verify166_validateAdding73MonitorLineItem
+10-06-2025 00:09:43 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 00:09:49 - Information : Starting initApplication
+10-06-2025 00:10:31 - Information : Ending initApplication
+10-06-2025 00:10:31 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 00:13:12 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 00:13:12 - Information : Starting switch to window
+10-06-2025 00:13:12 - Information : Ending switch to window
+10-06-2025 00:13:22 - Information : Starting icnStartDateCalender
+10-06-2025 00:13:22 - Information : Starting icnStartDateCalender 2
+10-06-2025 00:13:24 - Information : Starting icnStartDateCalender 3
+10-06-2025 00:13:27 - Information : Starting icnStartDateCalender 4
+10-06-2025 00:13:32 - Information : Starting icnEndDateCalender
+10-06-2025 00:13:50 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 00:13:50 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 00:14:26 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in validateElementExists.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.Verification.validateElementExists(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 259
+10-06-2025 00:14:26 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 00:14:56 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-06-2025 00:14:56 - Exception : Exception occuered in Verify02_DataType_Shedule actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 00:14:56 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 00:15:26 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"(//span[normalize-space()= 'Create a blank schedule'])[last()]"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-06-2025 00:15:26 - Exception : Exception occuered in Verify02_DataType_Shedule actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//span[normalize-space()= 'Create a blank schedule'])[last()]"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 00:15:26 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 00:15:56 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in isCellHighlighted.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//label[normalize-space() = 'Start Date']/parent::div/following-sibling:: p-calendar/span"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.Verification.isClassContainsText(IWebDriver driver, By element, String cellText, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 542
+10-06-2025 00:15:56 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 00:16:27 - Exception : Exception: at getElementText : no such element: Unable to locate element: {"method":"xpath","selector":"//h5[normalize-space()='Create new Schedule']"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-06-2025 00:16:27 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in get element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//h5[normalize-space()='Create new Schedule']"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.getElementText(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 407
+10-06-2025 00:16:27 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 00:16:27 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in validateText.
+NUnit.Framework.AssertionException:   Expected string length 0 but was 12. Strings differ at index 0.
+  Expected: <string.Empty>
+  But was:  "Oct 31, 2015"
+  -----------^
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.AreEqual(Object expected, Object actual)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTextEquals(IWebDriver driver, String actual, String expected, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 342
+10-06-2025 00:16:27 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 00:16:27 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in validateText.
+NUnit.Framework.AssertionException:   Expected string length 0 but was 12. Strings differ at index 0.
+  Expected: <string.Empty>
+  But was:  "Dec 16, 2026"
+  -----------^
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.AreEqual(Object expected, Object actual)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTextEquals(IWebDriver driver, String actual, String expected, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 342
+10-06-2025 00:16:27 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 00:16:43 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 00:16:54 - Information : Starting initApplication
+10-06-2025 00:17:35 - Information : Ending initApplication
+10-06-2025 00:17:35 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 00:20:19 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 00:20:19 - Information : Starting switch to window
+10-06-2025 00:20:19 - Information : Ending switch to window
+10-06-2025 00:20:29 - Information : Starting icnStartDateCalender
+10-06-2025 00:20:29 - Information : Starting icnStartDateCalender 2
+10-06-2025 00:20:32 - Information : Starting icnStartDateCalender 3
+10-06-2025 00:20:34 - Information : Starting icnStartDateCalender 4
+10-06-2025 00:20:40 - Information : Starting icnEndDateCalender
+10-06-2025 00:20:58 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 00:20:58 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 00:21:34 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:21:34 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 00:21:37 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 00:21:37 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 00:21:45 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 00:21:45 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 00:21:45 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:21:45 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 00:21:45 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:21:45 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 00:21:46 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:21:46 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 00:21:47 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:21:47 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 00:21:51 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:21:51 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 00:22:28 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:22:28 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 00:22:38 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 00:22:38 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 00:22:39 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:22:39 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 00:23:00 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 00:23:00 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 00:23:09 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 00:23:09 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 00:23:22 - Exception : Exception: at clickElement : element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 00:23:22 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 00:23:22 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 00:23:37 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 00:23:37 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 00:23:50 - Information : Ending  AddLineItemBySearching method
+10-06-2025 00:23:50 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 00:24:23 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 00:24:23 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 00:24:23 - Information : Staringing clickOnAddButton method
+10-06-2025 00:24:23 - Information : Ending clickOnAddButton method
+10-06-2025 00:24:59 - Exception : Exception occuered in verifyAddLineItemsButton actionError in validateText.
+NUnit.Framework.AssertionException:   Expected: True
+  But was:  False
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.True(Boolean condition)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTrue(IWebDriver driver, Boolean actual, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 384
+10-06-2025 00:24:59 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 00:25:19 - Exception : Exception: at clickElement : element click intercepted: Element <h4 _ngcontent-ng-c3344075837="" tooltipposition="bottom" class="p-element">...</h4> is not clickable at point (286, 705). Other element would receive the click: <ul role="listbox" class="p-dropdown-items ng-star-inserted" id="pn_id_220_list" aria-label="Option List">...</ul>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 00:25:19 - Exception : Exception occuered in validateAdding73ValueLineItem() actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <h4 _ngcontent-ng-c3344075837="" tooltipposition="bottom" class="p-element">...</h4> is not clickable at point (286, 705). Other element would receive the click: <ul role="listbox" class="p-dropdown-items ng-star-inserted" id="pn_id_220_list" aria-label="Option List">...</ul>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 00:25:19 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 00:25:24 - Information : Staringing clickOnAddButton method
+10-06-2025 00:25:25 - Information : Ending clickOnAddButton method
+10-06-2025 00:30:55 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 00:31:02 - Information : Starting initApplication
+10-06-2025 00:31:43 - Information : Ending initApplication
+10-06-2025 00:31:43 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 00:34:21 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 00:34:21 - Information : Starting switch to window
+10-06-2025 00:34:21 - Information : Ending switch to window
+10-06-2025 00:34:31 - Information : Starting icnStartDateCalender
+10-06-2025 00:34:31 - Information : Starting icnStartDateCalender 2
+10-06-2025 00:34:33 - Information : Starting icnStartDateCalender 3
+10-06-2025 00:34:35 - Information : Starting icnStartDateCalender 4
+10-06-2025 00:34:41 - Information : Starting icnEndDateCalender
+10-06-2025 00:34:59 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 00:34:59 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 00:35:35 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in validateElementExists.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.Verification.validateElementExists(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 259
+10-06-2025 00:35:35 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 00:36:05 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-06-2025 00:36:05 - Exception : Exception occuered in Verify02_DataType_Shedule actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 00:36:05 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 00:36:35 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"(//span[normalize-space()= 'Create a blank schedule'])[last()]"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-06-2025 00:36:35 - Exception : Exception occuered in Verify02_DataType_Shedule actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//span[normalize-space()= 'Create a blank schedule'])[last()]"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 00:36:35 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 00:37:06 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in isCellHighlighted.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//label[normalize-space() = 'Start Date']/parent::div/following-sibling:: p-calendar/span"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.Verification.isClassContainsText(IWebDriver driver, By element, String cellText, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 542
+10-06-2025 00:37:06 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 00:43:54 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 00:44:01 - Information : Starting initApplication
+10-06-2025 00:44:42 - Information : Ending initApplication
+10-06-2025 00:44:42 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 00:47:22 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 00:47:22 - Information : Starting switch to window
+10-06-2025 00:47:22 - Information : Ending switch to window
+10-06-2025 00:47:32 - Information : Starting icnStartDateCalender
+10-06-2025 00:47:32 - Information : Starting icnStartDateCalender 2
+10-06-2025 00:47:34 - Information : Starting icnStartDateCalender 3
+10-06-2025 00:47:36 - Information : Starting icnStartDateCalender 4
+10-06-2025 00:47:42 - Information : Starting icnEndDateCalender
+10-06-2025 00:48:00 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 00:48:00 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 00:48:24 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:48:24 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 00:48:26 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 00:48:26 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 00:48:34 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 00:48:34 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 00:48:35 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:48:35 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 00:48:35 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:48:35 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 00:48:35 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:48:35 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 00:48:36 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:48:36 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 00:48:40 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:48:40 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 00:49:17 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:49:17 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 00:49:27 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 00:49:27 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 00:49:28 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:49:28 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 00:49:50 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 00:49:50 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 00:49:59 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 00:49:59 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 00:50:12 - Exception : Exception: at clickElement : element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 00:50:12 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 00:50:12 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 00:50:27 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 00:50:27 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 00:50:40 - Information : Ending  AddLineItemBySearching method
+10-06-2025 00:50:40 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 00:51:14 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 00:51:14 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 00:51:14 - Information : Staringing clickOnAddButton method
+10-06-2025 00:51:14 - Information : Ending clickOnAddButton method
+10-06-2025 00:51:20 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 00:51:20 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 00:51:27 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 00:51:27 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 00:51:32 - Information : Staringing clickOnAddButton method
+10-06-2025 00:51:33 - Information : Ending clickOnAddButton method
+10-06-2025 00:51:38 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 00:51:38 - Information : Starting Verify166_validateAdding73MonitorLineItem
+10-06-2025 00:51:43 - Information : Ending validateAdding73MonitorLineItem method
+10-06-2025 00:51:44 - Information : Copy test report... 
+10-06-2025 00:54:43 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 00:54:49 - Information : Starting initApplication
+10-06-2025 00:55:31 - Information : Ending initApplication
+10-06-2025 00:55:31 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 00:58:10 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 00:58:11 - Information : Starting switch to window
+10-06-2025 00:58:11 - Information : Ending switch to window
+10-06-2025 00:58:21 - Information : Starting icnStartDateCalender
+10-06-2025 00:58:22 - Information : Starting icnStartDateCalender 2
+10-06-2025 00:58:24 - Information : Starting icnStartDateCalender 3
+10-06-2025 00:58:26 - Information : Starting icnStartDateCalender 4
+10-06-2025 00:58:32 - Information : Starting icnEndDateCalender
+10-06-2025 00:58:51 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 00:58:51 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 00:59:20 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:59:20 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 00:59:22 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 00:59:22 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 00:59:32 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 00:59:32 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 00:59:32 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:59:32 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 00:59:32 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:59:32 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 00:59:32 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:59:32 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 00:59:33 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:59:33 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 00:59:39 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 00:59:39 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 01:00:16 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:00:16 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 01:00:26 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 01:00:26 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 01:00:28 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:00:28 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 01:00:50 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 01:00:50 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 01:00:59 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 01:00:59 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 01:01:13 - Exception : Exception: at clickElement : element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 01:01:13 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 01:01:14 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 01:01:29 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 01:01:29 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 01:01:42 - Information : Ending  AddLineItemBySearching method
+10-06-2025 01:01:42 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 01:02:16 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 01:02:16 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 01:02:16 - Information : Staringing clickOnAddButton method
+10-06-2025 01:02:16 - Information : Ending clickOnAddButton method
+10-06-2025 01:02:22 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 01:02:22 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 01:02:28 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 01:02:28 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 01:02:33 - Information : Staringing clickOnAddButton method
+10-06-2025 01:02:34 - Information : Ending clickOnAddButton method
+10-06-2025 01:02:40 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 01:02:40 - Information : Starting Verify166_validateAdding73MonitorLineItem
+10-06-2025 01:02:45 - Information : Ending validateAdding73MonitorLineItem method
+10-06-2025 01:02:46 - Information : Copy test report... 
+10-06-2025 01:04:40 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 01:04:52 - Information : Starting initApplication
+10-06-2025 01:05:35 - Information : Ending initApplication
+10-06-2025 01:05:35 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 01:08:16 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 01:08:17 - Information : Starting switch to window
+10-06-2025 01:08:17 - Information : Ending switch to window
+10-06-2025 01:08:27 - Information : Starting icnStartDateCalender
+10-06-2025 01:08:28 - Information : Starting icnStartDateCalender 2
+10-06-2025 01:08:30 - Information : Starting icnStartDateCalender 3
+10-06-2025 01:08:32 - Information : Starting icnStartDateCalender 4
+10-06-2025 01:08:38 - Information : Starting icnEndDateCalender
+10-06-2025 01:08:56 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 01:08:56 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 01:09:24 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:09:24 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 01:09:26 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 01:09:26 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 01:09:36 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 01:09:36 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 01:09:36 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:09:36 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 01:09:37 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:09:37 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 01:09:37 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:09:37 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 01:09:38 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:09:38 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 01:09:43 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:09:43 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 01:10:20 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:10:20 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 01:10:30 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 01:10:30 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 01:10:32 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:10:32 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 01:10:54 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 01:10:54 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 01:11:04 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 01:11:04 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 01:11:22 - Exception : Exception: at clickElement : element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 01:11:22 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <div class="p-dropdown p-component p-inputwrapper" id="pn_id_26" style="height: 32px; width: 165px;">...</div> is not clickable at point (1629, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 01:11:22 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 01:11:37 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 01:11:37 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 01:11:51 - Information : Ending  AddLineItemBySearching method
+10-06-2025 01:11:51 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 01:14:28 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 01:14:34 - Information : Starting initApplication
+10-06-2025 01:15:17 - Information : Ending initApplication
+10-06-2025 01:15:17 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 01:17:57 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 01:17:57 - Information : Starting switch to window
+10-06-2025 01:17:57 - Information : Ending switch to window
+10-06-2025 01:18:08 - Information : Starting icnStartDateCalender
+10-06-2025 01:18:08 - Information : Starting icnStartDateCalender 2
+10-06-2025 01:18:10 - Information : Starting icnStartDateCalender 3
+10-06-2025 01:18:12 - Information : Starting icnStartDateCalender 4
+10-06-2025 01:18:18 - Information : Starting icnEndDateCalender
+10-06-2025 01:18:37 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 01:18:37 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 01:19:00 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:19:00 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 01:19:03 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 01:19:03 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 01:19:12 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 01:19:12 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 01:19:13 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:19:13 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 01:19:13 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:19:13 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 01:19:13 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:19:13 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 01:19:14 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:19:14 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 01:19:19 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:19:19 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 01:19:56 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:19:56 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 01:20:06 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 01:20:06 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 01:20:08 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:20:08 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 01:20:31 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 01:20:31 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 01:20:40 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 01:20:40 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 01:20:59 - Exception : Exception: at clickElement : element click intercepted: Element <chevrondownicon class="p-element p-icon-wrapper ng-star-inserted">...</chevrondownicon> is not clickable at point (1686, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 01:20:59 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <chevrondownicon class="p-element p-icon-wrapper ng-star-inserted">...</chevrondownicon> is not clickable at point (1686, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 01:20:59 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 01:21:14 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 01:21:14 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 01:21:28 - Information : Ending  AddLineItemBySearching method
+10-06-2025 01:21:28 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 01:24:07 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 01:24:09 - Information : Starting initApplication
+10-06-2025 01:24:52 - Information : Ending initApplication
+10-06-2025 01:24:52 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 01:27:32 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 01:27:33 - Information : Starting switch to window
+10-06-2025 01:27:33 - Information : Ending switch to window
+10-06-2025 01:27:43 - Information : Starting icnStartDateCalender
+10-06-2025 01:27:44 - Information : Starting icnStartDateCalender 2
+10-06-2025 01:27:46 - Information : Starting icnStartDateCalender 3
+10-06-2025 01:27:48 - Information : Starting icnStartDateCalender 4
+10-06-2025 01:27:54 - Information : Starting icnEndDateCalender
+10-06-2025 01:28:13 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 01:28:13 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 01:28:46 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:28:46 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 01:28:49 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 01:28:49 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 01:28:58 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 01:28:58 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 01:28:58 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:28:58 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 01:28:59 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:28:59 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 01:28:59 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:28:59 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 01:29:00 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:29:00 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 01:29:05 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:29:05 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 01:29:42 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:29:42 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 01:29:52 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 01:29:52 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 01:29:54 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 01:29:54 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 01:30:16 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 01:30:16 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 01:30:26 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 01:30:26 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 01:30:49 - Exception : Exception: at clickElement : element click intercepted: Element <chevrondownicon class="p-element p-icon-wrapper ng-star-inserted">...</chevrondownicon> is not clickable at point (1686, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 01:30:49 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <chevrondownicon class="p-element p-icon-wrapper ng-star-inserted">...</chevrondownicon> is not clickable at point (1686, 130). Other element would receive the click: <div class="ng-tns-c662934324-32 p-dialog-mask p-component-overlay p-component-overlay-enter p-dialog-mask-scrollblocker ng-star-inserted" style="z-index: 1101;">...</div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 01:30:49 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 01:31:05 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 01:31:05 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 01:31:18 - Information : Ending  AddLineItemBySearching method
+10-06-2025 01:31:18 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 01:31:51 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 01:31:51 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 01:31:51 - Information : Staringing clickOnAddButton method
+10-06-2025 01:31:52 - Information : Ending clickOnAddButton method
+10-06-2025 01:31:57 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 01:31:57 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 01:32:03 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 01:32:03 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 01:32:08 - Information : Staringing clickOnAddButton method
+10-06-2025 01:32:09 - Information : Ending clickOnAddButton method
+10-06-2025 01:32:15 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 01:32:15 - Information : Starting Verify166_validateAdding73MonitorLineItem
+10-06-2025 01:32:21 - Information : Ending validateAdding73MonitorLineItem method
+10-06-2025 01:32:21 - Information : Copy test report... 
+10-06-2025 10:11:39 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 10:11:52 - Information : Starting initApplication
+10-06-2025 10:12:34 - Information : Ending initApplication
+10-06-2025 10:12:34 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 10:15:16 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 10:15:16 - Information : Starting switch to window
+10-06-2025 10:15:16 - Information : Ending switch to window
+10-06-2025 10:15:26 - Information : Starting icnStartDateCalender
+10-06-2025 10:15:27 - Information : Starting icnStartDateCalender 2
+10-06-2025 10:15:29 - Information : Starting icnStartDateCalender 3
+10-06-2025 10:15:31 - Information : Starting icnStartDateCalender 4
+10-06-2025 10:15:37 - Information : Starting icnEndDateCalender
+10-06-2025 10:15:56 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 10:15:56 - Information : Starting Verify02_AddLineItems method
+10-06-2025 10:16:15 - Information : Staringing clickOnAddButton method
+10-06-2025 10:16:16 - Information : Ending clickOnAddButton method
+10-06-2025 10:16:26 - Information : Staringing clickOnAddButton method
+10-06-2025 10:16:28 - Information : Ending clickOnAddButton method
+10-06-2025 10:16:44 - Information : Clicked Line Item 3 and 5
+10-06-2025 10:16:44 - Information : Clicked Line Item
+10-06-2025 10:16:50 - Information : 1000 entered to line item
+10-06-2025 10:16:50 - Information : Ending addLineItems method
+10-06-2025 10:16:50 - Information : Starting Verify03_PartialPeriod method
+10-06-2025 10:16:56 - Information : Ending addLineItems method
+10-06-2025 10:16:56 - Information : Starting Verify04_ShowPartialPeriodTable method
+10-06-2025 10:17:48 - Information : Ending addLineItems method
+10-06-2025 10:17:48 - Information : Starting Verify05_PartialPeriodMethodsList method
+10-06-2025 10:17:49 - Information : Ending addLineItems method
+10-06-2025 10:17:49 - Information : Starting Verify06_ShowPartialPeriodTable method
+10-06-2025 10:18:50 - Information : Ending addLineItems method
+10-06-2025 10:18:50 - Information : Starting Verify07_STUB_LineItemValueWith_YTD_Option method
+10-06-2025 10:18:59 - Information : Clicked Line Item 3 and 5
+10-06-2025 10:18:59 - Information : Clicked Line Item
+10-06-2025 10:19:05 - Information : 400 entered to line item
+10-06-2025 10:19:05 - Information : Ending addLineItems method
+10-06-2025 10:19:05 - Information : Starting Verify08_PhaseManagementWith_YTD_Option method
+10-06-2025 10:19:13 - Information : Ending addLineItems method
+10-06-2025 10:19:13 - Information : Starting Verify09_AddPhaseWith_YTD_Option method
+10-06-2025 10:19:56 - Information : Ending addLineItems method
+10-06-2025 10:19:56 - Information : Starting Verify10_ConfigurePartialPeriodListWith_YTD_Option method
+10-06-2025 10:20:13 - Information : Ending addLineItems method
+10-06-2025 10:20:13 - Information : Starting Verify11_STUB_AttributeWith_YTD_Option method
+10-06-2025 10:20:21 - Information : Ending addLineItems method
+10-06-2025 10:20:21 - Information : Starting Verify12_Update_YTD_AttributeWith_YTD_Option method
+10-06-2025 10:20:32 - Information : Ending addLineItems method
+10-06-2025 10:20:32 - Information : Starting Verify13_FlatDiscountRateMiddleConvention_YTD_Option method
+10-06-2025 10:21:09 - Information : Ending flatDiscountRateMiddleConvention method
+10-06-2025 10:21:09 - Information : Starting Verify14_SelectProRate method
+10-06-2025 10:21:31 - Information : Clicked Line Item 3 and 5
+10-06-2025 10:21:32 - Exception : Exception: at clickElement : stale element reference: stale element not found in the current frame
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+10-06-2025 10:21:32 - Exception : Exception occuered in addLineItems actionError in click Element object.
+OpenQA.Selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 10:21:32 - Information : Starting Verify15_PhaseManagementWith_ProRate_Option method
+10-06-2025 10:21:42 - Information : Ending addLineItems method
+10-06-2025 10:21:42 - Information : Starting Verify16_AddPhaseWith_ProRate_Option method
+10-06-2025 10:22:24 - Information : Ending addLineItems method
+10-06-2025 10:22:24 - Information : Starting Verify17_ConfigurePartialPeriodListWith_ProRate_Option method
+10-06-2025 10:22:36 - Information : Close(t - 0) - Close(YTD) is added in line item list
+10-06-2025 10:22:36 - Information : Open(t - 0) - Open(YTD) is added in line item list
+10-06-2025 10:22:36 - Information : Revenue(t - 0) - Revenue(YTD) is added in line item list
+10-06-2025 10:22:36 - Information : Gross Profit(t - 0) - Gross Profit(YTD) is added in line item list
+10-06-2025 10:22:39 - Information : Ending addLineItems method
+10-06-2025 10:22:39 - Information : Starting Verify18_STUB_AttributeWith_ProRate_Option method
+10-06-2025 10:22:44 - Exception : Exception occuered in addLineItems actionError in validateText.
+NUnit.Framework.AssertionException:   Expected string length 3 but was 17. Strings differ at index 0.
+  Expected: "600"
+  But was:  "586.3013698630137"
+  -----------^
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.AreEqual(Object expected, Object actual)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTextEquals(IWebDriver driver, String actual, String expected, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 342
+10-06-2025 10:22:44 - Information : Starting Verify19_Update_ProRate_AttributeWith_ProRate_Option method
+10-06-2025 10:22:57 - Information : Ending addLineItems method
+10-06-2025 10:22:57 - Information : Starting Verify20_FlatDiscountRateBeginningConvention_ProRate_Option method
+10-06-2025 10:23:25 - Information : Ending flatDiscountRateMiddleConvention method
+10-06-2025 10:23:25 - Information : Starting Verify21_SelectLTM method
+10-06-2025 10:23:51 - Information : Clicked Line Item 3 and 5
+10-06-2025 10:23:51 - Information : Clicked Line Item
+10-06-2025 10:23:57 - Information : 400 entered to line item
+10-06-2025 10:23:57 - Information : Ending addLineItems method
+10-06-2025 10:23:57 - Information : Starting Verify22_PhaseManagementWith_LTM_Option method
+10-06-2025 10:24:08 - Information : Ending addLineItems method
+10-06-2025 10:24:08 - Information : Starting Verify23_AddPhaseWith_LTM_Option method
+10-06-2025 10:24:52 - Information : Ending addLineItems method
+10-06-2025 10:24:52 - Information : Starting Verify24_ConfigurePartialPeriodListWith_LTM_Option method
+10-06-2025 10:25:05 - Information : Ending addLineItems method
+10-06-2025 10:25:05 - Information : Starting Verify25_STUB_AttributeWith_LTM_Option method
+10-06-2025 10:25:12 - Exception : Exception occuered in addLineItems actionError in validateText.
+NUnit.Framework.AssertionException:   Expected string length 18 but was 17. Strings differ at index 0.
+  Expected: "-63046.75342465753"
+  But was:  "834.5205479452055"
+  -----------^
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.AreEqual(Object expected, Object actual)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTextEquals(IWebDriver driver, String actual, String expected, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 342
+10-06-2025 10:25:12 - Information : Starting Verify26_Update_ProRate_AttributeWith_LTM_Option method
+10-06-2025 10:25:24 - Information : Ending addLineItems method
+10-06-2025 10:25:24 - Information : Starting Verify28_SelectAnnualisedCashflow method
+10-06-2025 10:27:38 - Information : Ending addLineItems method
+10-06-2025 10:27:38 - Information : Starting Verify29_SelectIRRFromReturnAnalysisKPIs method
+10-06-2025 10:28:21 - Information : Ending addLineItems method
+10-06-2025 10:28:21 - Information : Starting Verify30_DeletePartialPeriodDCF method
+10-06-2025 10:29:33 - Information : Ending DeleteDCF method
+10-06-2025 10:29:33 - Information : Starting Verify31_DateRange_CreateDcf method
+10-06-2025 10:30:38 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 10:30:38 - Information : Starting switch to window
+10-06-2025 10:30:38 - Information : Ending switch to window
+10-06-2025 10:30:48 - Information : Starting icnStartDateCalender
+10-06-2025 10:30:48 - Information : Starting icnStartDateCalender 2
+10-06-2025 10:30:50 - Information : Starting icnStartDateCalender 3
+10-06-2025 10:30:52 - Information : Starting icnStartDateCalender 4
+10-06-2025 10:30:58 - Information : Starting icnEndDateCalender
+10-06-2025 10:31:13 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 10:31:13 - Information : Starting Verify02_AddLineItems method
+10-06-2025 10:47:00 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 10:47:07 - Information : Starting initApplication
+10-06-2025 10:47:48 - Information : Ending initApplication
+10-06-2025 10:47:48 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 10:50:30 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 10:50:30 - Information : Starting switch to window
+10-06-2025 10:50:30 - Information : Ending switch to window
+10-06-2025 10:50:40 - Information : Starting icnStartDateCalender
+10-06-2025 10:50:40 - Information : Starting icnStartDateCalender 2
+10-06-2025 10:50:43 - Information : Starting icnStartDateCalender 3
+10-06-2025 10:50:45 - Information : Starting icnStartDateCalender 4
+10-06-2025 10:50:51 - Information : Starting icnEndDateCalender
+10-06-2025 10:51:09 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 10:51:09 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 10:51:40 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 10:51:40 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 10:51:43 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 10:51:43 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 10:51:54 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 10:51:54 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 10:51:55 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 10:51:55 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 10:51:55 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 10:51:55 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 10:51:55 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 10:51:55 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 10:51:56 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 10:51:56 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 10:52:01 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 10:52:01 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 10:52:38 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 10:52:38 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 10:52:48 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 10:52:48 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 10:52:52 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 10:52:52 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 10:53:15 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 10:53:15 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 10:53:27 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 10:53:27 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 10:54:21 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in validateText.
+NUnit.Framework.AssertionException:   Expected: True
+  But was:  False
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.True(Boolean condition)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTrue(IWebDriver driver, Boolean actual, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 384
+10-06-2025 10:54:21 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 10:54:38 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 10:54:38 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 10:54:51 - Information : Ending  AddLineItemBySearching method
+10-06-2025 10:54:51 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 10:55:25 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 10:55:25 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 10:55:25 - Information : Staringing clickOnAddButton method
+10-06-2025 10:55:25 - Information : Ending clickOnAddButton method
+10-06-2025 10:55:31 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 10:55:31 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 10:55:37 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 10:55:37 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 10:55:42 - Information : Staringing clickOnAddButton method
+10-06-2025 10:55:43 - Information : Ending clickOnAddButton method
+10-06-2025 10:55:49 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 10:55:49 - Information : Starting Verify166_validateAdding73MonitorLineItem
+10-06-2025 10:55:54 - Information : Ending validateAdding73MonitorLineItem method
+10-06-2025 10:55:55 - Information : Copy test report... 
+10-06-2025 10:59:08 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 10:59:15 - Information : Starting initApplication
+10-06-2025 10:59:58 - Information : Ending initApplication
+10-06-2025 10:59:58 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 11:02:39 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 11:02:40 - Information : Starting switch to window
+10-06-2025 11:02:40 - Information : Ending switch to window
+10-06-2025 11:02:50 - Information : Starting icnStartDateCalender
+10-06-2025 11:02:50 - Information : Starting icnStartDateCalender 2
+10-06-2025 11:02:52 - Information : Starting icnStartDateCalender 3
+10-06-2025 11:02:55 - Information : Starting icnStartDateCalender 4
+10-06-2025 11:03:01 - Information : Starting icnEndDateCalender
+10-06-2025 11:03:24 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 11:03:24 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 11:03:33 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:03:33 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 11:03:36 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 11:03:36 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 11:03:46 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 11:03:46 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 11:03:46 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:03:46 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 11:03:46 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:03:46 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 11:03:46 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:03:46 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 11:03:48 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:03:48 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 11:03:53 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:03:53 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 11:04:30 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:04:30 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 11:04:39 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 11:04:40 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 11:04:41 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:04:41 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 11:05:03 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 11:05:03 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 11:05:13 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 11:05:13 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 11:06:05 - Exception : Exception occuered inVerifyPopUpOpeningOnPressingShift actionError in validateText.
+NUnit.Framework.AssertionException:   Expected: True
+  But was:  False
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.True(Boolean condition)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTrue(IWebDriver driver, Boolean actual, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 384
+10-06-2025 11:06:05 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 11:06:20 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 11:06:20 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 11:06:34 - Information : Ending  AddLineItemBySearching method
+10-06-2025 11:06:34 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 11:07:07 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 11:07:07 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 11:07:07 - Information : Staringing clickOnAddButton method
+10-06-2025 11:07:07 - Information : Ending clickOnAddButton method
+10-06-2025 11:07:13 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 11:07:13 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 11:07:20 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 11:07:20 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 11:07:25 - Information : Staringing clickOnAddButton method
+10-06-2025 11:07:26 - Information : Ending clickOnAddButton method
+10-06-2025 11:07:31 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 11:07:31 - Information : Starting Verify166_validateAdding73MonitorLineItem
+10-06-2025 11:07:36 - Information : Ending validateAdding73MonitorLineItem method
+10-06-2025 11:07:37 - Information : Copy test report... 
+10-06-2025 11:14:11 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 11:14:21 - Information : Starting initApplication
+10-06-2025 11:15:04 - Information : Ending initApplication
+10-06-2025 11:15:04 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 11:17:50 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 11:17:51 - Information : Starting switch to window
+10-06-2025 11:17:51 - Information : Ending switch to window
+10-06-2025 11:18:01 - Information : Starting icnStartDateCalender
+10-06-2025 11:18:01 - Information : Starting icnStartDateCalender 2
+10-06-2025 11:18:03 - Information : Starting icnStartDateCalender 3
+10-06-2025 11:18:06 - Information : Starting icnStartDateCalender 4
+10-06-2025 11:18:12 - Information : Starting icnEndDateCalender
+10-06-2025 11:18:36 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 11:18:36 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 11:18:47 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:18:47 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 11:18:50 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 11:18:50 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 11:19:02 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 11:19:02 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 11:19:03 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:19:03 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 11:19:03 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:19:03 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 11:19:03 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:19:03 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 11:19:04 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:19:05 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 11:19:10 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:19:10 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 11:19:47 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:19:47 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 11:19:57 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 11:19:57 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 11:20:01 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 11:20:01 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 11:20:25 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 11:20:25 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 11:20:36 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 11:20:36 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 11:21:05 - Information : Ending VerifyPopUpOpeningOnPressingShift method
+10-06-2025 11:21:05 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 11:21:22 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 11:21:22 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 11:21:35 - Information : Ending  AddLineItemBySearching method
+10-06-2025 11:21:35 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 11:22:09 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 11:22:09 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 11:22:09 - Information : Staringing clickOnAddButton method
+10-06-2025 11:22:09 - Information : Ending clickOnAddButton method
+10-06-2025 11:22:15 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 11:22:15 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 11:22:21 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 11:22:21 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 11:22:26 - Information : Staringing clickOnAddButton method
+10-06-2025 11:22:27 - Information : Ending clickOnAddButton method
+10-06-2025 12:31:53 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 12:32:04 - Information : Starting initApplication
+10-06-2025 12:32:47 - Information : Ending initApplication
+10-06-2025 12:32:47 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 12:35:27 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 12:35:27 - Information : Starting switch to window
+10-06-2025 12:35:27 - Information : Ending switch to window
+10-06-2025 12:35:38 - Information : Starting icnStartDateCalender
+10-06-2025 12:35:38 - Information : Starting icnStartDateCalender 2
+10-06-2025 12:35:40 - Information : Starting icnStartDateCalender 3
+10-06-2025 12:35:42 - Information : Starting icnStartDateCalender 4
+10-06-2025 12:35:48 - Information : Starting icnEndDateCalender
+10-06-2025 12:36:12 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 12:36:12 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 12:36:22 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 12:36:22 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 12:36:24 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 12:36:24 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 12:36:33 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 12:36:33 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 12:36:34 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 12:36:34 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 12:36:34 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 12:36:34 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 12:36:34 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 12:36:34 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 12:36:35 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 12:36:35 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 12:36:40 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 12:36:40 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 12:37:17 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 12:37:17 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 12:37:27 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 12:37:27 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 12:37:29 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 12:37:29 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 12:37:51 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 12:37:51 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 12:38:01 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 12:38:01 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 12:38:29 - Information : Ending VerifyPopUpOpeningOnPressingShift method
+10-06-2025 12:38:29 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 12:38:46 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 12:38:46 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 12:38:58 - Information : Ending  AddLineItemBySearching method
+10-06-2025 12:38:58 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 12:39:32 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 12:39:32 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 12:39:32 - Information : Staringing clickOnAddButton method
+10-06-2025 12:39:32 - Information : Ending clickOnAddButton method
+10-06-2025 12:39:38 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 12:39:38 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 12:39:44 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 12:39:44 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 12:39:49 - Information : Staringing clickOnAddButton method
+10-06-2025 12:39:50 - Information : Ending clickOnAddButton method
+10-06-2025 12:39:55 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 12:39:55 - Information : Starting Verify166_validateAdding73MonitorLineItem
+10-06-2025 12:40:01 - Information : Ending validateAdding73MonitorLineItem method
+10-06-2025 12:40:01 - Information : Starting Verify167_validateReorderingOfLineItem
+10-06-2025 12:40:17 - Information : Ending _validateReorderingOfLineItem method
+10-06-2025 12:40:17 - Information : Starting Verify169_UpdateLineItemName method
+10-06-2025 12:41:31 - Exception : Exception occuered in updateLineItem actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='toast-content']/p[contains(normalize-space(),'Attribute Line Name successfully updated')]"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+10-06-2025 12:41:31 - Information : Starting Verify170_DeleteRowItemValidate method
+10-06-2025 12:41:35 - Information : Ending DeleteRowItemValidate method
+10-06-2025 12:41:35 - Information : Starting Verify171_validateDeleteRowItemPopup method
+10-06-2025 12:41:41 - Information : Gross Profit
+10-06-2025 12:41:44 - Exception : Exception occuered in validateDeleteRowItemPopup actionError in click Element object.
+OpenQA.Selenium.InvalidSelectorException: invalid selector: Unable to locate an element with the xpath expression (//span[contains(text(),'Are you sure you want to delete row 'Gross Profit'?')])[last()] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(//span[contains(text(),'Are you sure you want to delete row 'Gross Profit'?')])[last()]' is not a valid XPath expression.
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+10-06-2025 12:41:44 - Information : Starting Verify172_validateDeleteButtonWhenTextWrong method
+10-06-2025 12:42:17 - Information : Ending validateDeleteButtonWhenTextWrong method
+10-06-2025 12:42:17 - Information : Starting Verify173_validatePopupClosedWhenClickedCancelAfterEnteringCorrectName method
+10-06-2025 12:42:19 - Exception : Exception occuered in validatePopupClosedWhenClickedCancelAfterEnteringCorrectName actionError in validateText.
+NUnit.Framework.AssertionException:   Expected: False
+  But was:  True
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.False(Boolean condition)
+   at QubitXSeleniumUIAutomationTest.Verification.validateFalse(IWebDriver driver, Boolean actual, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 398
+10-06-2025 12:42:19 - Information : Starting Verify174_ValidateDeleteLineItem method
+10-06-2025 12:42:23 - Information : Ending ValidateDeleteLineItem method
+10-06-2025 12:42:24 - Information : Copy test report... 
+10-06-2025 14:44:01 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 14:44:14 - Information : Starting initApplication
+10-06-2025 14:44:56 - Information : Ending initApplication
+10-06-2025 14:44:56 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 14:45:36 - Exception : Exception: at clickElement : element click intercepted: Element <a _ngcontent-pyk-c16="" class="tab-title mat-tab-link mat-focus-indicator ng-star-inserted" mat-tab-link="" queryparamshandling="preserve" routerlinkactive="" href="#/valuation?id=0a611462-7944-472a-8c93-61ccad78ea67&amp;fv=4&amp;fundName=Manthan%2017&amp;versionName=FIRST&amp;parentId=96eb778c-e384-4090-b260-d1865a198257" aria-disabled="false" tabindex="0">...</a> is not clickable at point (218, 133). Other element would receive the click: <div class="cdk-overlay-backdrop cdk-overlay-dark-backdrop cdk-overlay-backdrop-showing"></div>
+  (Session info: chrome=137.0.7151.69)
+10-06-2025 14:45:36 - Exception : Exception occuered in VerifyDcfDateValidation actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <a _ngcontent-pyk-c16="" class="tab-title mat-tab-link mat-focus-indicator ng-star-inserted" mat-tab-link="" queryparamshandling="preserve" routerlinkactive="" href="#/valuation?id=0a611462-7944-472a-8c93-61ccad78ea67&amp;fv=4&amp;fundName=Manthan%2017&amp;versionName=FIRST&amp;parentId=96eb778c-e384-4090-b260-d1865a198257" aria-disabled="false" tabindex="0">...</a> is not clickable at point (218, 133). Other element would receive the click: <div class="cdk-overlay-backdrop cdk-overlay-dark-backdrop cdk-overlay-backdrop-showing"></div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 14:45:36 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 14:46:15 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in validateElementExists.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.Verification.validateElementExists(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 259
+10-06-2025 14:46:15 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 14:46:45 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-06-2025 14:46:45 - Exception : Exception occuered in Verify02_DataType_Shedule actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//ul/li/a/span/i"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 14:46:45 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 14:47:19 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 14:47:24 - Information : Starting initApplication
+10-06-2025 14:48:06 - Information : Ending initApplication
+10-06-2025 14:48:06 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 14:48:22 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-06-2025 14:48:28 - Information : Starting initApplication
+10-06-2025 14:49:10 - Information : Ending initApplication
+10-06-2025 14:49:10 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+10-06-2025 14:51:50 - Information : Starting clickOnCreateANewDCFButton
+10-06-2025 14:51:50 - Information : Starting switch to window
+10-06-2025 14:51:50 - Information : Ending switch to window
+10-06-2025 14:52:00 - Information : Starting icnStartDateCalender
+10-06-2025 14:52:00 - Information : Starting icnStartDateCalender 2
+10-06-2025 14:52:03 - Information : Starting icnStartDateCalender 3
+10-06-2025 14:52:05 - Information : Starting icnStartDateCalender 4
+10-06-2025 14:52:11 - Information : Starting icnEndDateCalender
+10-06-2025 14:52:34 - Information : Ending VerifyDcfDateValidation method
+10-06-2025 14:52:34 - Information : Starting Verify145_Schedule_TC01 method
+10-06-2025 14:52:44 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 14:52:44 - Information : Starting Verify146_Schedule_CreateBlankScheduleOption_TC02 method
+10-06-2025 14:52:47 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 14:52:47 - Information : Starting Verify147_Schedule_CreateBlankSchedulePannel_TC03 method
+10-06-2025 14:52:56 - Information : Ending Verify02_DataType_Shedule method
+10-06-2025 14:52:56 - Information : Starting Verify148_Schedule_CreateBlankSchedulePannel2_TC04 method
+10-06-2025 14:52:56 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 14:52:56 - Information : Starting Verify150_Schedule_StartDate_TC05 method
+10-06-2025 14:52:56 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 14:52:56 - Information : Starting Verify151_Schedule_StartDateToaster_TC06 method
+10-06-2025 14:52:57 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 14:52:57 - Information : Starting Verify152_Schedule_EndDate_TC10 method
+10-06-2025 14:52:58 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 14:52:58 - Information : Starting Verify153_Schedule_CreateSchedule_TC12 method
+10-06-2025 14:53:02 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 14:53:02 - Information : Starting Verify154_Schedule_PannelClose_TC11 method
+10-06-2025 14:53:39 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 14:53:39 - Information : Starting Verify155_Schedule_DefaultName_TC13 method
+10-06-2025 14:53:49 - Information : Ending Verify14_DataType_Shedule_TC13 method
+10-06-2025 14:53:49 - Information : Starting Verify156_Schedule_SchedulePage_TC14 method
+10-06-2025 14:53:51 - Information : Ending Verify09_DataType_GP_stakes method
+10-06-2025 14:53:51 - Information : Starting  Verify157_VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 14:54:12 - Information : Ending VerifyCreateScheduleWithInconsistentPeriod method
+10-06-2025 14:54:12 - Information : Starting  Verify158_VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor
+10-06-2025 14:54:21 - Information : Ending VerifyCreateScheduleWithInconsistentPeriodFethchFrom73Monitor method
+10-06-2025 14:54:21 - Information : Starting  Verify159_VerifyPopUpOpeningOnPressingShift
+10-06-2025 14:54:50 - Information : Ending VerifyPopUpOpeningOnPressingShift method
+10-06-2025 14:54:50 - Information : Starting Verify160_AddLineItemFromOpenedPopup
+10-06-2025 14:55:05 - Information : Ending AddLineItemFromOpenedPopup method
+10-06-2025 14:55:05 - Information : Starting Verify161_AddLineItemBySearching
+10-06-2025 14:55:18 - Information : Ending  AddLineItemBySearching method
+10-06-2025 14:55:18 - Information : Starting Verify162_verifyPopupNotOpen
+10-06-2025 14:55:52 - Information : Ending  verifyPopupNotOpen method
+10-06-2025 14:55:52 - Information : Starting Verify163_verifyAddLineItemsButton
+10-06-2025 14:55:52 - Information : Staringing clickOnAddButton method
+10-06-2025 14:55:52 - Information : Ending clickOnAddButton method
+10-06-2025 14:55:58 - Information : Ending  verifyAddLineItemsButton method
+10-06-2025 14:55:58 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 14:56:04 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 14:56:04 - Information : Starting Verify164_validateAdding73ValueLineItem()
+10-06-2025 14:56:09 - Information : Staringing clickOnAddButton method
+10-06-2025 14:56:09 - Information : Ending clickOnAddButton method
+10-06-2025 14:56:14 - Information : Ending validateAdding73ValueLineItem() method
+10-06-2025 14:56:14 - Information : Starting Verify166_validateAdding73MonitorLineItem
+10-06-2025 14:56:20 - Information : Ending validateAdding73MonitorLineItem method
+10-06-2025 14:56:20 - Information : Starting Verify167_validatePeriodDateAndTypeAfterChangingTimezone
+10-06-2025 14:56:20 - Information : Changing System Time Zone to Hawaii...
+10-06-2025 14:56:20 - Information : System time zone changed to Hawaiian Standard Time.
+10-06-2025 14:56:31 - Information : Ending validatePeriodDateAndTypeAfterChangingTimezone method
+10-06-2025 14:56:31 - Information : Starting Verify167_validateReorderingOfLineItem
+10-06-2025 14:56:46 - Information : Ending _validateReorderingOfLineItem method
+10-06-2025 14:56:46 - Information : Starting Verify169_UpdateLineItemName method
+10-06-2025 14:58:02 - Exception : Exception occuered in updateLineItem actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='toast-content']/p[contains(normalize-space(),'Attribute Line Name successfully updated')]"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+10-06-2025 14:58:02 - Information : Starting Verify170_DeleteRowItemValidate method
+10-06-2025 14:58:05 - Information : Ending DeleteRowItemValidate method
+10-06-2025 14:58:05 - Information : Starting Verify171_validateDeleteRowItemPopup method
+10-06-2025 14:58:11 - Information : Gross Profit
+10-06-2025 14:58:14 - Exception : Exception occuered in validateDeleteRowItemPopup actionError in click Element object.
+OpenQA.Selenium.InvalidSelectorException: invalid selector: Unable to locate an element with the xpath expression (//span[contains(text(),'Are you sure you want to delete row 'Gross Profit'?')])[last()] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '(//span[contains(text(),'Are you sure you want to delete row 'Gross Profit'?')])[last()]' is not a valid XPath expression.
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+10-06-2025 14:58:14 - Information : Starting Verify172_validateDeleteButtonWhenTextWrong method
+10-06-2025 14:58:47 - Information : Ending validateDeleteButtonWhenTextWrong method
+10-06-2025 14:58:47 - Information : Starting Verify173_validatePopupClosedWhenClickedCancelAfterEnteringCorrectName method
+10-06-2025 14:59:22 - Information : Ending validatePopupClosedWhenClickedCancelAfterEnteringCorrectName method
+10-06-2025 14:59:22 - Information : Starting Verify174_ValidateDeleteLineItem method
+10-06-2025 14:59:27 - Information : Ending ValidateDeleteLineItem method
+10-06-2025 14:59:27 - Information : Starting Verify175_ValidateDrilldownPanel method
+10-06-2025 14:59:27 - Exception : Exception: at clickElement : stale element reference: stale element not found in the current frame
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+10-06-2025 14:59:27 - Exception : Exception occuered in ValidateDrilldownPanel actionError in click Element object.
+OpenQA.Selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+10-06-2025 14:59:28 - Information : Copy test report... 

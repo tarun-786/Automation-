@@ -1,0 +1,166 @@
+24-05-2025 00:00:48 - Exception : Exception: at clickElement : element not interactable
+  (Session info: chrome=136.0.7103.114)
+24-05-2025 00:00:48 - Exception : Exception occuered in VerifyDeleteDCF actionError in click Element object.
+OpenQA.Selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=136.0.7103.114)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:00:48 - Information : Starting Verify137_DataType_PhaseFormula2_TC17 method
+24-05-2025 00:02:09 - Exception : Exception: at clickElement : element not interactable
+  (Session info: chrome=136.0.7103.114)
+24-05-2025 00:02:09 - Exception : Exception occuered in addLineItems actionError in click Element object.
+OpenQA.Selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=136.0.7103.114)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:02:09 - Information : Starting Verify138_DataType_partialPeriod_TC27 method
+24-05-2025 00:02:09 - Information : Staringing clickOnAddButton method
+24-05-2025 00:02:13 - Exception : Exception: at clickElement : element click intercepted: Element <button pripple="" pautofocus="" class="p-ripple p-element p-button p-component add-line-item-btn" type="button" data-pc-name="button" data-pc-section="root">...</button> is not clickable at point (195, 563). Other element would receive the click: <div _ngcontent-ng-c3786358474="" class="preview_grids">...</div>
+  (Session info: chrome=136.0.7103.114)
+24-05-2025 00:02:13 - Exception : Exception occuered in Verify14_DataType_partialPeriod_TC27 actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <button pripple="" pautofocus="" class="p-ripple p-element p-button p-component add-line-item-btn" type="button" data-pc-name="button" data-pc-section="root">...</button> is not clickable at point (195, 563). Other element would receive the click: <div _ngcontent-ng-c3786358474="" class="preview_grids">...</div>
+  (Session info: chrome=136.0.7103.114)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:02:13 - Information : Starting Verify140_DataType_GxDataInput_TC28 method
+24-05-2025 00:02:13 - Information : Staringing clickOnAddButton method
+24-05-2025 00:02:18 - Exception : Exception: at clickElement : element click intercepted: Element <button pripple="" pautofocus="" class="p-ripple p-element p-button p-component add-line-item-btn" type="button" data-pc-name="button" data-pc-section="root">...</button> is not clickable at point (195, 563). Other element would receive the click: <div _ngcontent-ng-c3786358474="" class="preview_grids">...</div>
+  (Session info: chrome=136.0.7103.114)
+24-05-2025 00:02:18 - Exception : Exception occuered in Verify14_DataType_GxDataInput_TC28 actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <button pripple="" pautofocus="" class="p-ripple p-element p-button p-component add-line-item-btn" type="button" data-pc-name="button" data-pc-section="root">...</button> is not clickable at point (195, 563). Other element would receive the click: <div _ngcontent-ng-c3786358474="" class="preview_grids">...</div>
+  (Session info: chrome=136.0.7103.114)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:02:18 - Information : Starting Verify141_DataType_DataManipulation_TC28 method
+24-05-2025 00:03:08 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//tr[9]/td/p-celleditor/span[text()= ' 11,111.0 ']"}
+  (Session info: chrome=136.0.7103.114); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+24-05-2025 00:03:08 - Exception : Exception occuered in Verify14_DataType_DataManipulation_TC28 actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//tr[9]/td/p-celleditor/span[text()= ' 11,111.0 ']"}
+  (Session info: chrome=136.0.7103.114); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:03:08 - Information : Starting Verify131_baisc1 method
+24-05-2025 00:03:58 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"(//span[@class='p-inputswitch-slider'])[2]"}
+  (Session info: chrome=136.0.7103.114); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+24-05-2025 00:03:58 - Exception : Exception occuered in VerifyDeleteDCF actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//span[@class='p-inputswitch-slider'])[2]"}
+  (Session info: chrome=136.0.7103.114); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:03:58 - Information : Starting Verify142_GP_stakes_TC01 method
+24-05-2025 00:03:59 - Exception : Exception: at clickElement : element click intercepted: Element <label _ngcontent-ng-c145611880="" class="menu_item_title" for="...">Finite</label> is not clickable at point (1205, 130). Other element would receive the click: <div _ngcontent-ng-c3786358474="" class="tab-view-container">...</div>
+  (Session info: chrome=136.0.7103.114)
+24-05-2025 00:03:59 - Exception : Exception occuered in Verify01_DataType_GP_stakes actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <label _ngcontent-ng-c145611880="" class="menu_item_title" for="...">Finite</label> is not clickable at point (1205, 130). Other element would receive the click: <div _ngcontent-ng-c3786358474="" class="tab-view-container">...</div>
+  (Session info: chrome=136.0.7103.114)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:03:59 - Information : Starting Verify131_baisc1 method
+24-05-2025 00:04:49 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class = 'p-checkbox-box']"}
+  (Session info: chrome=136.0.7103.114); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+24-05-2025 00:04:49 - Exception : Exception occuered in Verify24_DataType_GP_stakes actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class = 'p-checkbox-box']"}
+  (Session info: chrome=136.0.7103.114); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:04:49 - Information : Starting Verify09_DataType_GP_stakes method
+24-05-2025 00:05:40 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id = 'pn_id_67']"}
+  (Session info: chrome=136.0.7103.114); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+24-05-2025 00:05:40 - Exception : Exception occuered in Verify09_DataType_GP_stakes actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id = 'pn_id_67']"}
+  (Session info: chrome=136.0.7103.114); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 00:05:40 - Information : Starting Verify29_DataType_GP_stakes method
+24-05-2025 23:47:48 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+24-05-2025 23:47:57 - Information : Starting initApplication
+24-05-2025 23:48:40 - Information : Ending initApplication
+24-05-2025 23:48:40 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+24-05-2025 23:51:26 - Information : Starting clickOnCreateANewDCFButton
+24-05-2025 23:51:27 - Information : Starting switch to window
+24-05-2025 23:51:27 - Information : Ending switch to window
+24-05-2025 23:51:37 - Information : Starting icnStartDateCalender
+24-05-2025 23:51:37 - Information : Starting icnStartDateCalender 2
+24-05-2025 23:51:40 - Information : Starting icnStartDateCalender 3
+24-05-2025 23:51:42 - Information : Starting icnStartDateCalender 4
+24-05-2025 23:51:48 - Information : Starting icnEndDateCalender
+24-05-2025 23:52:03 - Information : Ending VerifyDcfDateValidation method
+24-05-2025 23:52:03 - Information : Starting Verify132_AddLineItems method
+24-05-2025 23:53:12 - Information : Clicked Line Item 3 and 5
+24-05-2025 23:53:13 - Information : Clicked Line Item
+24-05-2025 23:53:18 - Information : 1000 entered to line item
+24-05-2025 23:53:39 - Information : Ending addLineItems method
+24-05-2025 23:53:39 - Information : Starting verify133_DataType_TC01 method
+24-05-2025 23:54:00 - Information : Ending verify02_DataType method
+24-05-2025 23:54:00 - Information : Starting verify134_DataType_AttributeTable_TC03 method
+24-05-2025 23:54:04 - Exception : Exception occuered in VerifyDeleteDCF actionelement not interactable
+  (Session info: chrome=136.0.7103.114)
+24-05-2025 23:54:04 - Information : Starting  verify135_DataType_PhaseFormula_TC06 method
+24-05-2025 23:54:06 - Exception : Exception: at clickElement : element click intercepted: Element <div data-pc-name="inputswitch" data-pc-section="root" class="p-inputswitch p-component p-inputswitch-checked p-disabled">...</div> is not clickable at point (1486, 254). Other element would receive the click: <p-inputswitch _ngcontent-ng-c600911430="" class="p-element ng-dirty ng-touched">...</p-inputswitch>
+  (Session info: chrome=136.0.7103.114)
+24-05-2025 23:54:06 - Exception : Exception occuered in VerifyDeleteDCF actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <div data-pc-name="inputswitch" data-pc-section="root" class="p-inputswitch p-component p-inputswitch-checked p-disabled">...</div> is not clickable at point (1486, 254). Other element would receive the click: <p-inputswitch _ngcontent-ng-c600911430="" class="p-element ng-dirty ng-touched">...</p-inputswitch>
+  (Session info: chrome=136.0.7103.114)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+24-05-2025 23:54:06 - Information : Starting verify136_DataType_TotalsColumn_TC16 method
+24-05-2025 23:56:01 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+24-05-2025 23:56:06 - Information : Starting initApplication
+24-05-2025 23:56:49 - Information : Ending initApplication
+24-05-2025 23:56:49 - Information : Starting Verify01_PartialPeriod_CreateDcf method
+24-05-2025 23:59:27 - Information : Starting clickOnCreateANewDCFButton
+24-05-2025 23:59:27 - Information : Starting switch to window
+24-05-2025 23:59:27 - Information : Ending switch to window
+24-05-2025 23:59:37 - Information : Starting icnStartDateCalender
+24-05-2025 23:59:37 - Information : Starting icnStartDateCalender 2
+24-05-2025 23:59:40 - Information : Starting icnStartDateCalender 3
+24-05-2025 23:59:42 - Information : Starting icnStartDateCalender 4
+24-05-2025 23:59:48 - Information : Starting icnEndDateCalender

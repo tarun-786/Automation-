@@ -1,0 +1,1591 @@
+10-05-2025 17:58:08 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-05-2025 17:58:15 - Information : Starting initApplication
+10-05-2025 17:58:57 - Information : Ending initApplication
+10-05-2025 17:58:57 - Information : Starting Verify01_PathToCreateDcf method
+10-05-2025 18:00:43 - Information : Ending VerifyDcfDateValidation method
+10-05-2025 18:00:43 - Information : Starting Verify02_CreateDcfDateValidation method
+10-05-2025 18:00:44 - Information : Starting clickOnCreateANewDCFButton
+10-05-2025 18:00:45 - Information : Starting switch to window
+10-05-2025 18:00:45 - Information : Ending switch to window
+10-05-2025 18:00:52 - Information : ++++++++++++++2018
+10-05-2025 18:00:52 - Information : ------------------------------------Annual
+10-05-2025 18:00:56 - Information : Starting icnStartDateCalender
+10-05-2025 18:00:56 - Information : Starting icnStartDateCalender 2
+10-05-2025 18:00:58 - Information : Starting icnStartDateCalender 3
+10-05-2025 18:01:01 - Information : Starting icnStartDateCalender 4
+10-05-2025 18:01:03 - Information : Ending VerifyDcfDateValidation method
+10-05-2025 18:01:03 - Information : Starting Verify03_CreateDcfLifeOfProjectValidation method
+10-05-2025 18:01:04 - Information : Starting icnStartDateCalender
+10-05-2025 18:01:04 - Information : Starting icnStartDateCalender 2
+10-05-2025 18:01:07 - Information : Starting icnStartDateCalender 3
+10-05-2025 18:01:09 - Information : Starting icnStartDateCalender 4
+10-05-2025 18:01:22 - Information : Ending CreateDcfLifeOfProjectValidation method
+10-05-2025 18:01:22 - Information : Starting Verify04_CreateDcfEndYearValidation method
+10-05-2025 18:01:25 - Information : Starting icnEndDateCalender
+10-05-2025 18:01:33 - Information : Ending CreateDcfEndYearValidation method
+10-05-2025 18:01:33 - Information : Starting Verify05_CreateDcfCurrencyUnitValidation method
+10-05-2025 18:01:34 - Information : Ending CreateDcfCurrencyUnitValidation method
+10-05-2025 18:01:34 - Information : Starting Verify06_CreateDcfYearHeaderValidation method
+10-05-2025 18:01:46 - Information : ++++++++++++++++++++++++++++++++++++++++++++++2018
+10-05-2025 18:01:46 - Information : ##############################################2018
+10-05-2025 18:01:46 - Information : Ending CreateDcfYearHeaderValidation method
+10-05-2025 18:01:46 - Information : Starting Verify07_AddFirstLineItem method
+10-05-2025 18:01:57 - Information : Ending addLineItems method
+10-05-2025 18:01:57 - Information : Starting Verify08_AddLineItems method
+10-05-2025 18:02:31 - Information : Ending addLineItems method
+10-05-2025 18:02:31 - Information : Starting Verify09_DeleteRowItemValidate method
+10-05-2025 18:02:34 - Information : Ending DeleteRowItemValidate method
+10-05-2025 18:02:34 - Information : Starting Verify010_AttributeTable_DeleteLineItem method
+10-05-2025 18:02:41 - Information : closes
+10-05-2025 18:03:41 - Information : Ending deleteLineItem method
+10-05-2025 18:03:41 - Information : Starting Verify11_DragDropLineItem method
+10-05-2025 18:03:46 - Information : Starting dragFirstLineItem method
+10-05-2025 18:03:52 - Information : Ending dragFirstLineItem method
+10-05-2025 18:03:58 - Information : Ending dragDropLineItem method
+10-05-2025 18:03:58 - Information : Starting Verify12_UpdateLineItemName method
+10-05-2025 18:04:13 - Information : Ending updateLineItem method
+10-05-2025 18:04:13 - Information : Starting Verify13_UpdateLineItemValue method
+10-05-2025 18:04:24 - Information : Ending updateLineItemValue method
+10-05-2025 18:04:24 - Information : Starting Verify14_FullyBuiltDiscounting method
+10-05-2025 18:04:42 - Information : Ending fullyBuiltDiscounting method
+10-05-2025 18:04:42 - Information : Starting Verify15_DcfSummaryFullyBuiltDiscount method
+10-05-2025 18:04:57 - Information : Ending dcfSummaryFullyBuiltDiscount method
+10-05-2025 18:04:57 - Information : Starting Verify16_FlatDiscountRateMiddleConvention method
+10-05-2025 18:05:14 - Information : Ending flatDiscountRateMiddleConvention method
+10-05-2025 18:05:14 - Information : Starting Verify17_DcfSummaryFlatDiscountMiddleYear method
+10-05-2025 18:05:32 - Information : Ending dcfSummaryFlatDiscountMiddleYear method
+10-05-2025 18:05:32 - Information : Starting Verify18_FlatDiscountRateBeginningConvention method
+10-05-2025 18:05:43 - Information : Ending flatDiscountRateBeginningConvention method
+10-05-2025 18:05:43 - Information : Starting Verify19_DcfSummaryFlatDiscountBeginningYear method
+10-05-2025 18:06:01 - Information : Ending dcfSummaryFlatDiscountBeginningYear method
+10-05-2025 18:06:01 - Information : Starting Verify20_ManagePhaseSetValidate method
+10-05-2025 18:06:10 - Information : Ending managePhaseSetValidate method
+10-05-2025 18:06:10 - Information : Starting Verify21_CancelCreatePhaseSet method
+10-05-2025 18:06:17 - Information : Ending cancelCreatePhaseSet method
+10-05-2025 18:06:17 - Information : Starting Verify22_CreatePhaseSet method
+10-05-2025 18:06:29 - Information : Ending cancelCreatePhaseSet method
+10-05-2025 18:06:29 - Information : Starting Verify23_CreateDuplicatePhaseSet method
+10-05-2025 18:06:41 - Exception : Exception: at getElementText : stale element reference: stale element not found in the current frame
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+10-05-2025 18:06:41 - Exception : Exception occuered in createDuplicatePhaseSet actionError in get element object.
+OpenQA.Selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.get_Text()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.getElementText(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 405
+10-05-2025 18:06:41 - Information : Starting Verify24_EndDateCannotBeSameAsStartDate method
+10-05-2025 18:07:18 - Information : Ending updatePhase method
+10-05-2025 18:07:18 - Information : Starting Verify25_PhaseNameAlreadyExists method
+10-05-2025 18:07:37 - Information : Ending updatePhase method
+10-05-2025 18:07:37 - Information : Starting Verify26_PhaseNameLengthError method
+10-05-2025 18:07:49 - Information : Ending updatePhase method
+10-05-2025 18:07:49 - Information : Starting Verify28_CurrentEndDateShouldBeAfterCurrentStartDate method
+10-05-2025 18:08:00 - Exception : Exception: at clickElement : element click intercepted: Element <span _ngcontent-ng-c3961617425="">...</span> is not clickable at point (855, 369). Other element would receive the click: <div class="p-tabview-panels">...</div>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 18:08:00 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span _ngcontent-ng-c3961617425="">...</span> is not clickable at point (855, 369). Other element would receive the click: <div class="p-tabview-panels">...</div>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 18:08:00 - Information : Starting Verify29_StartDateShouldBeAfterLastEndDate method
+10-05-2025 18:08:07 - Exception : Exception: at clickElement : element click intercepted: Element <span _ngcontent-ng-c3961617425="">...</span> is not clickable at point (855, 369). Other element would receive the click: <div role="tabpanel" class="p-tabview-panel ng-star-inserted" id="pn_id_31_content" aria-hidden="false" aria-labelledby="pn_id_31_header_action" data-pc-name="tabpanel">...</div>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 18:08:07 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span _ngcontent-ng-c3961617425="">...</span> is not clickable at point (855, 369). Other element would receive the click: <div role="tabpanel" class="p-tabview-panel ng-star-inserted" id="pn_id_31_content" aria-hidden="false" aria-labelledby="pn_id_31_header_action" data-pc-name="tabpanel">...</div>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 18:08:07 - Information : Starting Verify30_SaveAndApplyPhase method
+10-05-2025 18:08:09 - Exception : Exception: at clickElement : element click intercepted: Element <span class="p-button-label ng-star-inserted" data-pc-section="label">...</span> is not clickable at point (1451, 650). Other element would receive the click: <div _ngcontent-ng-c2915243211="" class="sidebar_footer_btn_grp ng-star-inserted">...</div>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 18:08:09 - Exception : Exception occuered in SaveAndApplyPhase actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span class="p-button-label ng-star-inserted" data-pc-section="label">...</span> is not clickable at point (1451, 650). Other element would receive the click: <div _ngcontent-ng-c2915243211="" class="sidebar_footer_btn_grp ng-star-inserted">...</div>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 18:08:09 - Information : Starting Verify31_DeletePhase method
+10-05-2025 18:08:15 - Exception : Exception: at clickElement : element click intercepted: Element <span class="p-button-label ng-star-inserted" aria-hidden="false" data-pc-section="label">...</span> is not clickable at point (947, 254). Other element would receive the click: <td _ngcontent-ng-c3641334120="" peditablecolumn="" class="p-element p-editable-column" style="min-width: 955px; max-height: 40px;">...</td>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 18:08:15 - Exception : Exception occuered in deletePhase actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span class="p-button-label ng-star-inserted" aria-hidden="false" data-pc-section="label">...</span> is not clickable at point (947, 254). Other element would receive the click: <td _ngcontent-ng-c3641334120="" peditablecolumn="" class="p-element p-editable-column" style="min-width: 955px; max-height: 40px;">...</td>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 18:08:15 - Information : Starting Verify032_ConfigurePhaseFormula method
+10-05-2025 18:26:56 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-05-2025 18:27:00 - Information : Starting initApplication
+10-05-2025 18:27:42 - Information : Ending initApplication
+10-05-2025 18:27:42 - Information : Starting Verify01_PathToCreateDcf method
+10-05-2025 18:29:26 - Information : Ending VerifyDcfDateValidation method
+10-05-2025 18:29:26 - Information : Starting Verify02_CreateDcfDateValidation method
+10-05-2025 18:29:28 - Information : Starting clickOnCreateANewDCFButton
+10-05-2025 18:29:28 - Information : Starting switch to window
+10-05-2025 18:29:28 - Information : Ending switch to window
+10-05-2025 18:29:35 - Information : ++++++++++++++2018
+10-05-2025 18:29:35 - Information : ------------------------------------Annual
+10-05-2025 18:29:39 - Information : Starting icnStartDateCalender
+10-05-2025 18:29:39 - Information : Starting icnStartDateCalender 2
+10-05-2025 18:29:41 - Information : Starting icnStartDateCalender 3
+10-05-2025 18:29:44 - Information : Starting icnStartDateCalender 4
+10-05-2025 18:29:46 - Information : Ending VerifyDcfDateValidation method
+10-05-2025 18:29:46 - Information : Starting Verify03_CreateDcfLifeOfProjectValidation method
+10-05-2025 18:29:47 - Information : Starting icnStartDateCalender
+10-05-2025 18:29:47 - Information : Starting icnStartDateCalender 2
+10-05-2025 18:29:49 - Information : Starting icnStartDateCalender 3
+10-05-2025 18:29:52 - Information : Starting icnStartDateCalender 4
+10-05-2025 18:30:05 - Information : Ending CreateDcfLifeOfProjectValidation method
+10-05-2025 18:30:05 - Information : Starting Verify04_CreateDcfEndYearValidation method
+10-05-2025 18:30:08 - Information : Starting icnEndDateCalender
+10-05-2025 18:30:16 - Information : Ending CreateDcfEndYearValidation method
+10-05-2025 18:30:16 - Information : Starting Verify05_CreateDcfCurrencyUnitValidation method
+10-05-2025 18:30:17 - Information : Ending CreateDcfCurrencyUnitValidation method
+10-05-2025 18:30:17 - Information : Starting Verify06_CreateDcfYearHeaderValidation method
+10-05-2025 18:30:28 - Information : ++++++++++++++++++++++++++++++++++++++++++++++2018
+10-05-2025 18:30:28 - Information : ##############################################2018
+10-05-2025 18:30:28 - Information : Ending CreateDcfYearHeaderValidation method
+10-05-2025 18:30:28 - Information : Starting Verify07_AddFirstLineItem method
+10-05-2025 18:30:39 - Information : Ending addLineItems method
+10-05-2025 18:30:39 - Information : Starting Verify08_AddLineItems method
+10-05-2025 18:31:13 - Information : Ending addLineItems method
+10-05-2025 18:31:13 - Information : Starting Verify09_DeleteRowItemValidate method
+10-05-2025 18:31:16 - Information : Ending DeleteRowItemValidate method
+10-05-2025 18:31:16 - Information : Starting Verify010_AttributeTable_DeleteLineItem method
+10-05-2025 18:31:22 - Information : closes
+10-05-2025 18:32:22 - Information : Ending deleteLineItem method
+10-05-2025 18:32:22 - Information : Starting Verify11_DragDropLineItem method
+10-05-2025 18:32:27 - Information : Starting dragFirstLineItem method
+10-05-2025 18:32:34 - Information : Ending dragFirstLineItem method
+10-05-2025 18:32:40 - Information : Ending dragDropLineItem method
+10-05-2025 18:32:40 - Information : Starting Verify12_UpdateLineItemName method
+10-05-2025 18:32:55 - Information : Ending updateLineItem method
+10-05-2025 18:32:55 - Information : Starting Verify13_UpdateLineItemValue method
+10-05-2025 18:33:05 - Information : Ending updateLineItemValue method
+10-05-2025 18:33:05 - Information : Starting Verify14_FullyBuiltDiscounting method
+10-05-2025 18:33:24 - Information : Ending fullyBuiltDiscounting method
+10-05-2025 18:33:24 - Information : Starting Verify15_DcfSummaryFullyBuiltDiscount method
+10-05-2025 18:33:39 - Information : Ending dcfSummaryFullyBuiltDiscount method
+10-05-2025 18:33:39 - Information : Starting Verify16_FlatDiscountRateMiddleConvention method
+10-05-2025 18:33:56 - Information : Ending flatDiscountRateMiddleConvention method
+10-05-2025 18:33:56 - Information : Starting Verify17_DcfSummaryFlatDiscountMiddleYear method
+10-05-2025 18:34:14 - Information : Ending dcfSummaryFlatDiscountMiddleYear method
+10-05-2025 18:34:14 - Information : Starting Verify18_FlatDiscountRateBeginningConvention method
+10-05-2025 18:34:24 - Information : Ending flatDiscountRateBeginningConvention method
+10-05-2025 18:34:24 - Information : Starting Verify19_DcfSummaryFlatDiscountBeginningYear method
+10-05-2025 18:34:42 - Information : Ending dcfSummaryFlatDiscountBeginningYear method
+10-05-2025 18:34:42 - Information : Starting Verify20_ManagePhaseSetValidate method
+10-05-2025 18:34:51 - Information : Ending managePhaseSetValidate method
+10-05-2025 18:34:51 - Information : Starting Verify21_CancelCreatePhaseSet method
+10-05-2025 18:34:58 - Information : Ending cancelCreatePhaseSet method
+10-05-2025 18:34:58 - Information : Starting Verify22_CreatePhaseSet method
+10-05-2025 18:35:10 - Information : Ending cancelCreatePhaseSet method
+10-05-2025 18:35:10 - Information : Starting Verify23_CreateDuplicatePhaseSet method
+10-05-2025 18:35:20 - Information : Ending createDuplicatePhaseSet method
+10-05-2025 18:35:20 - Information : Starting Verify24_EndDateCannotBeSameAsStartDate method
+10-05-2025 18:35:56 - Information : Ending updatePhase method
+10-05-2025 18:35:56 - Information : Starting Verify25_PhaseNameAlreadyExists method
+10-05-2025 18:36:15 - Information : Ending updatePhase method
+10-05-2025 18:36:15 - Information : Starting Verify26_PhaseNameLengthError method
+10-05-2025 18:36:26 - Information : Ending updatePhase method
+10-05-2025 18:36:26 - Information : Starting Verify28_CurrentEndDateShouldBeAfterCurrentStartDate method
+10-05-2025 18:36:37 - Exception : Exception: at clickElement : element click intercepted: Element <span _ngcontent-ng-c3961617425="">...</span> is not clickable at point (855, 369). Other element would receive the click: <div class="p-tabview-panels">...</div>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 18:36:37 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span _ngcontent-ng-c3961617425="">...</span> is not clickable at point (855, 369). Other element would receive the click: <div class="p-tabview-panels">...</div>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 18:36:37 - Information : Starting Verify29_StartDateShouldBeAfterLastEndDate method
+10-05-2025 18:36:44 - Exception : Exception: at clickElement : element click intercepted: Element <span _ngcontent-ng-c3961617425="">...</span> is not clickable at point (855, 369). Other element would receive the click: <div role="tabpanel" class="p-tabview-panel ng-star-inserted" id="pn_id_31_content" aria-hidden="false" aria-labelledby="pn_id_31_header_action" data-pc-name="tabpanel">...</div>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 18:36:44 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span _ngcontent-ng-c3961617425="">...</span> is not clickable at point (855, 369). Other element would receive the click: <div role="tabpanel" class="p-tabview-panel ng-star-inserted" id="pn_id_31_content" aria-hidden="false" aria-labelledby="pn_id_31_header_action" data-pc-name="tabpanel">...</div>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 18:36:44 - Information : Starting Verify30_SaveAndApplyPhase method
+10-05-2025 18:36:46 - Exception : Exception: at clickElement : element click intercepted: Element <span class="p-button-label ng-star-inserted" data-pc-section="label">...</span> is not clickable at point (1451, 650). Other element would receive the click: <div _ngcontent-ng-c2915243211="" class="sidebar_footer_btn_grp ng-star-inserted">...</div>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 18:36:46 - Exception : Exception occuered in SaveAndApplyPhase actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span class="p-button-label ng-star-inserted" data-pc-section="label">...</span> is not clickable at point (1451, 650). Other element would receive the click: <div _ngcontent-ng-c2915243211="" class="sidebar_footer_btn_grp ng-star-inserted">...</div>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 18:36:46 - Information : Starting Verify31_DeletePhase method
+10-05-2025 18:36:52 - Exception : Exception: at clickElement : element click intercepted: Element <span class="p-button-label ng-star-inserted" aria-hidden="false" data-pc-section="label">...</span> is not clickable at point (947, 254). Other element would receive the click: <td _ngcontent-ng-c3641334120="" peditablecolumn="" class="p-element p-editable-column" style="min-width: 955px; max-height: 40px;">...</td>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 18:36:52 - Exception : Exception occuered in deletePhase actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span class="p-button-label ng-star-inserted" aria-hidden="false" data-pc-section="label">...</span> is not clickable at point (947, 254). Other element would receive the click: <td _ngcontent-ng-c3641334120="" peditablecolumn="" class="p-element p-editable-column" style="min-width: 955px; max-height: 40px;">...</td>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 18:36:52 - Information : Starting Verify032_ConfigurePhaseFormula method
+10-05-2025 18:37:49 - Exception : Exception occuered in AddFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//td/descendant::p"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 18:37:49 - Information : Starting Verify033_ConfigurePhaseFormulaYearHeaders method
+10-05-2025 18:38:39 - Exception : Exception: at getElementText : no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='dates-container']/descendant::span[text()='Dec 31, 2018']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 18:38:39 - Exception : Exception occuered in AddFormula actionError in get element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='dates-container']/descendant::span[text()='Dec 31, 2018']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.getElementText(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 405
+10-05-2025 18:38:39 - Information : Starting Verify034_ConfigurePhaseFormulaLineItems method
+10-05-2025 18:39:29 - Exception : Exception occuered in AddFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//td/descendant::p"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 18:39:29 - Information : Starting Verify035_ConfigurePhaseFormulaOffset method
+10-05-2025 21:08:13 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-05-2025 21:08:15 - Exception : Exception: Unable to initialize web driver : unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 21:08:15 - Information : Copy test report... 
+10-05-2025 21:08:22 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-05-2025 21:08:23 - Exception : Exception: Unable to initialize web driver : unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 21:08:24 - Information : Copy test report... 
+10-05-2025 21:08:34 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+10-05-2025 21:08:40 - Information : Starting initApplication
+10-05-2025 21:09:22 - Information : Ending initApplication
+10-05-2025 21:09:22 - Information : Starting Verify01_PathToCreateDcf method
+10-05-2025 21:11:06 - Information : Ending VerifyDcfDateValidation method
+10-05-2025 21:11:06 - Information : Starting Verify02_CreateDcfDateValidation method
+10-05-2025 21:11:07 - Information : Starting clickOnCreateANewDCFButton
+10-05-2025 21:11:08 - Exception : Exception: at clickElement : element click intercepted: Element <span class="p-button-label ng-star-inserted" aria-hidden="false" data-pc-section="label">...</span> is not clickable at point (1367, 43). Other element would receive the click: <div _ngcontent-ng-c2855714019="" tooltipposition="bottom" class="p-element align-right">...</div>
+  (Session info: chrome=136.0.7103.92)
+10-05-2025 21:11:08 - Exception : Exception occuered in VerifyDcfDateValidation actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span class="p-button-label ng-star-inserted" aria-hidden="false" data-pc-section="label">...</span> is not clickable at point (1367, 43). Other element would receive the click: <div _ngcontent-ng-c2855714019="" tooltipposition="bottom" class="p-element align-right">...</div>
+  (Session info: chrome=136.0.7103.92)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:11:08 - Information : Starting Verify03_CreateDcfLifeOfProjectValidation method
+10-05-2025 21:11:09 - Information : Starting icnStartDateCalender
+10-05-2025 21:12:00 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"(//button[@aria-label='Choose Date'])[1]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:12:00 - Exception : Exception occuered in CreateDcfLifeOfProjectValidation actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//button[@aria-label='Choose Date'])[1]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:12:00 - Information : Starting Verify04_CreateDcfEndYearValidation method
+10-05-2025 21:12:51 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"(//button[@aria-label='Choose Date'])[2]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:12:51 - Exception : Exception occuered in CreateDcfEndYearValidation actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//button[@aria-label='Choose Date'])[2]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:12:51 - Information : Starting Verify05_CreateDcfCurrencyUnitValidation method
+10-05-2025 21:13:42 - Exception : Exception occuered in CreateDcfCurrencyUnitValidation actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[contains(text(),'USD')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:13:42 - Information : Starting Verify06_CreateDcfYearHeaderValidation method
+10-05-2025 21:14:33 - Exception : Exception: at checkElementDisplayed : no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Next']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:14:33 - Exception : Exception occuered in CreateDcfYearHeaderValidation actionError in click Element Displayed object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Next']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.checkElementEnabled(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 871
+10-05-2025 21:14:33 - Information : Starting Verify07_AddFirstLineItem method
+10-05-2025 21:15:25 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//img[@class='ng-star-inserted']/parent::td"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:15:25 - Exception : Exception occuered in addLineItems actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//img[@class='ng-star-inserted']/parent::td"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:15:25 - Information : Starting Verify08_AddLineItems method
+10-05-2025 21:16:17 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//img[@class='ng-star-inserted']/parent::td"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:16:17 - Exception : Exception occuered in addLineItems actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//img[@class='ng-star-inserted']/parent::td"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:16:17 - Information : Starting Verify09_DeleteRowItemValidate method
+10-05-2025 21:17:10 - Exception : Exception occuered in DeleteRowItemValidate actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Delete Row Item']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass26_0.<fluentWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 465
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.fluentWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 465
+10-05-2025 21:17:10 - Information : Starting Verify010_AttributeTable_DeleteLineItem method
+10-05-2025 21:17:16 - Information : New Monthly DCF1720509703089
+10-05-2025 21:18:10 - Exception : Exception occuered in deleteLineItem actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Delete Row Item']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:18:10 - Information : Starting Verify11_DragDropLineItem method
+10-05-2025 21:18:15 - Information : Starting dragFirstLineItem method
+10-05-2025 21:18:21 - Information : Ending dragFirstLineItem method
+10-05-2025 21:19:13 - Exception : Exception occuered in dragDropLineItem actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='toast-content']/p[normalize-space(text()='Line Item re-ordered successfully.')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:19:13 - Information : Starting Verify12_UpdateLineItemName method
+10-05-2025 21:20:08 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[2]/td[1]/p-celleditor"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:20:08 - Exception : Exception occuered in updateLineItem actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[2]/td[1]/p-celleditor"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:20:08 - Information : Starting Verify13_UpdateLineItemValue method
+10-05-2025 21:21:06 - Exception : Exception: at enterKeys3 : no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[2]/td[3]/descendant::input"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:21:06 - Exception : Exception occuered in updateLineItemValue actionError in enter keys3 object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[2]/td[3]/descendant::input"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.enterKeys3(IWebDriver driver, By element, String keys, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 298
+10-05-2025 21:21:06 - Information : Starting Verify14_FullyBuiltDiscounting method
+10-05-2025 21:21:58 - Exception : Exception occuered in fullyBuiltDiscounting actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-button-label ng-star-inserted'][contains(text(),'Configure')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:21:58 - Information : Starting Verify15_DcfSummaryFullyBuiltDiscount method
+10-05-2025 21:22:53 - Exception : Exception occuered in dcfSummaryFullyBuiltDiscount actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:22:53 - Information : Starting Verify16_FlatDiscountRateMiddleConvention method
+10-05-2025 21:23:44 - Exception : Exception occuered in flatDiscountRateMiddleConvention actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Attributes Table']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:23:44 - Information : Starting Verify17_DcfSummaryFlatDiscountMiddleYear method
+10-05-2025 21:24:41 - Exception : Exception occuered in dcfSummaryFlatDiscountMiddleYear actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:24:41 - Information : Starting Verify18_FlatDiscountRateBeginningConvention method
+10-05-2025 21:25:31 - Exception : Exception occuered in flatDiscountRateBeginningConvention actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Attributes Table']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:25:31 - Information : Starting Verify19_DcfSummaryFlatDiscountBeginningYear method
+10-05-2025 21:26:28 - Exception : Exception occuered in dcfSummaryFlatDiscountBeginningYear actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:26:28 - Information : Starting Verify20_ManagePhaseSetValidate method
+10-05-2025 21:27:19 - Exception : Exception occuered in managePhaseSetValidate actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Attributes Table']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:27:19 - Information : Starting Verify21_CancelCreatePhaseSet method
+10-05-2025 21:28:09 - Exception : Exception occuered in cancelCreatePhaseSet actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()=' Add Phase Set ']/parent::a"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:28:09 - Information : Starting Verify22_CreatePhaseSet method
+10-05-2025 21:28:59 - Exception : Exception occuered in cancelCreatePhaseSet actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()=' Add Phase Set ']/parent::a"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:28:59 - Information : Starting Verify23_CreateDuplicatePhaseSet method
+10-05-2025 21:29:49 - Exception : Exception occuered in createDuplicatePhaseSet actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()=' Add Phase Set ']/parent::a"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:29:49 - Information : Starting Verify24_EndDateCannotBeSameAsStartDate method
+10-05-2025 21:30:51 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Manage Phases']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:30:51 - Information : Starting Verify25_PhaseNameAlreadyExists method
+10-05-2025 21:31:46 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[contains(text(),'Add a Phase')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:31:46 - Information : Starting Verify26_PhaseNameLengthError method
+10-05-2025 21:32:39 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"(//th[contains(text(),'Name of the phases')]/following::p-celleditor/span)[last()]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:32:39 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//th[contains(text(),'Name of the phases')]/following::p-celleditor/span)[last()]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:32:39 - Information : Starting Verify28_CurrentEndDateShouldBeAfterCurrentStartDate method
+10-05-2025 21:33:31 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"(//th[contains(text(),'Name of the phases')]/following::p-celleditor/span)[last()]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:33:31 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//th[contains(text(),'Name of the phases')]/following::p-celleditor/span)[last()]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:33:31 - Information : Starting Verify29_StartDateShouldBeAfterLastEndDate method
+10-05-2025 21:34:23 - Exception : Exception occuered in updatePhase actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[contains(text(),'Add a Phase')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:34:23 - Information : Starting Verify30_SaveAndApplyPhase method
+10-05-2025 21:35:14 - Exception : Exception occuered in SaveAndApplyPhase actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Save & Apply']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:35:14 - Information : Starting Verify31_DeletePhase method
+10-05-2025 21:36:09 - Exception : Exception occuered in deletePhase actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Manage Phases']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:36:09 - Information : Starting Verify032_ConfigurePhaseFormula method
+10-05-2025 21:37:06 - Exception : Exception occuered in AddFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//td/descendant::p"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:37:06 - Information : Starting Verify033_ConfigurePhaseFormulaYearHeaders method
+10-05-2025 21:37:56 - Exception : Exception: at getElementText : no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='dates-container']/descendant::span[text()='Dec 31, 2018']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:37:56 - Exception : Exception occuered in AddFormula actionError in get element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='dates-container']/descendant::span[text()='Dec 31, 2018']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.getElementText(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 405
+10-05-2025 21:37:56 - Information : Starting Verify034_ConfigurePhaseFormulaLineItems method
+10-05-2025 21:38:46 - Exception : Exception occuered in AddFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//td/descendant::p"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:38:46 - Information : Starting Verify035_ConfigurePhaseFormulaOffset method
+10-05-2025 21:39:38 - Exception : Exception occuered in AddFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//th[contains(text(),'Phases')]/following::input[1]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:39:38 - Information : Starting Verify036_ConfigurePhaseFormulaPreview method
+10-05-2025 21:40:28 - Exception : Exception occuered in AddFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[contains(text(),'Specific Year')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:40:28 - Information : Starting Verify037_AttributeTable_FxFormula method
+10-05-2025 21:41:20 - Exception : Exception occuered in FxFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[1]/td[3]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:41:20 - Information : Starting Verify038_DrilldownPanel method
+10-05-2025 21:42:19 - Exception : Exception occuered in VerfyDrilldownPanel actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//td[@class='p-element p-editable-column ng-star-inserted'])[1]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:42:19 - Information : Starting Verify039_UpdatePhaseFormula method
+10-05-2025 21:43:15 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-inputswitch-slider']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:43:15 - Exception : Exception occuered in updateFormula actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-inputswitch-slider']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:43:15 - Information : Starting Verify040_DeletePhaseFormula method
+10-05-2025 21:44:10 - Exception : Exception occuered in deleteFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//th[contains(text(),'Phases')]/following::input[1]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:44:10 - Information : Starting Verify041_ChangedLifeOfProject method
+10-05-2025 21:45:07 - Exception : Exception: at clickElement : invalid selector: Unable to locate an element with the xpath expression //label[contains(text(),'Indefinite'] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//label[contains(text(),'Indefinite']' is not a valid XPath expression.
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+10-05-2025 21:45:07 - Exception : Exception occuered in settingsDropdownDisplayed actionError in click Element object.
+OpenQA.Selenium.InvalidSelectorException: invalid selector: Unable to locate an element with the xpath expression //label[contains(text(),'Indefinite'] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//label[contains(text(),'Indefinite']' is not a valid XPath expression.
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:45:07 - Information : Starting Verify042_DCFSummaryDiscountedTerminalValue method
+10-05-2025 21:46:01 - Exception : Exception occuered in settingsDropdownDisplayed actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:46:01 - Information : Starting Verify043_SettingsDropdownDisplayed method
+10-05-2025 21:46:52 - Exception : Exception occuered in settingsDropdownDisplayed actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Attributes Table']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:46:52 - Information : Starting Verify044_GordonGrowthCashFlowPeriods method
+10-05-2025 21:47:42 - Exception : Exception occuered in GordonGrowthCashFlowPeriods actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[contains(text(),'Terminal Value Calculation')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:47:42 - Information : Starting Verify45_LongTermGrowthValueError method
+10-05-2025 21:48:32 - Exception : Exception occuered in LongTermGrowthValueError actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//label[contains(text(),'Long term growth rate:')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:48:32 - Information : Starting Verify46_AddTerminalYearValue method
+10-05-2025 21:49:27 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-inputswitch-slider']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 21:49:27 - Exception : Exception occuered in AddTerminalYearValue actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-inputswitch-slider']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 21:49:27 - Information : Starting Verify47_TerminalYearLTGR method
+10-05-2025 21:50:19 - Exception : Exception occuered in TerminalYearLTGR actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[contains(text(),'Revenue')]/following::input[2]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:50:19 - Information : Starting Verify48_UpdateTerminalYearFormula method
+10-05-2025 21:51:12 - Exception : Exception occuered in UpdateTerminalYearFormula actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[contains(text(),'Configure Phase Formulas')]/parent::div/span[1]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:51:12 - Information : Starting Verify49_GordonGrowtDCFSummaryCalculation method
+10-05-2025 21:52:04 - Exception : Exception occuered in gordonGrowthCalculation actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:52:04 - Information : Starting Verify50_H_GrowthAlgorithm method
+10-05-2025 21:52:54 - Exception : Exception occuered in H_GrowthAlgorithm actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Attributes Table']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:52:54 - Information : Starting Verify51_H_GrowthSections method
+10-05-2025 21:53:45 - Exception : Exception occuered in H_GrowthSections actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//h3[contains(text(),'High Growth Phase')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass26_0.<fluentWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 465
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.fluentWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 465
+10-05-2025 21:53:45 - Information : Starting Verify52_H_GrowthLineItemAttribute method
+10-05-2025 21:54:36 - Exception : Exception occuered in H_GrowthLineItemAttribute actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//label[contains(text(),'Attribute Considered for High Growth Rate')]/following::div[2]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:54:36 - Information : Starting Verify53_H_GrowthCashFlowD0Value method
+10-05-2025 21:55:26 - Exception : Exception: at enterKeys3 : Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')
+10-05-2025 21:55:26 - Exception : Exception occuered in H_GrowthCashFlowD0Value actionError in enter keys3 object.
+System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection. (Parameter 'index')
+   at System.Collections.Generic.List`1.get_Item(Int32 index)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.enterKeys4(IWebDriver driver, By element, Int32 indexValue, String keys, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 999
+10-05-2025 21:55:26 - Information : Starting Verify54_H_GrowthHighGrowthRateAs0 method
+10-05-2025 21:56:18 - Exception : Exception occuered in H_GrowthHighGrowthRateAs0 actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-button-label ng-star-inserted'][contains(text(),'Configure')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:56:18 - Information : Starting Verify55_H_GrowthDCFSummary method
+10-05-2025 21:57:10 - Exception : Exception occuered in H_GrowthDCFSummary actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:57:10 - Information : Starting Verify57_UnselectReturnAnalysis method
+10-05-2025 21:58:02 - Exception : Exception occuered in UnselectReturnAnalysis actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-button-label ng-star-inserted'][contains(text(),'Configure')]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:58:02 - Information : Starting Verify058_ExitMultiple method
+10-05-2025 21:58:54 - Exception : Exception occuered in exitMultipleWithCalendarisation actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Return Analysis KPIs']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:58:54 - Information : Starting Verify059_ExitMultipleWithCalendarisation method
+10-05-2025 21:59:44 - Exception : Exception occuered in exitMultipleWithCalendarisation actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@aria-label='Yes']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 21:59:44 - Information : Starting Verify060_ExitMultipleRollForwardFactor method
+10-05-2025 22:00:35 - Exception : Exception: at checkElementDisplayed : no such element: Unable to locate element: {"method":"xpath","selector":"//label[text()='Roll Forward Factor']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 22:00:35 - Exception : Exception occuered in exitMultipleWithCalendarisation actionError in click Element Displayed object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//label[text()='Roll Forward Factor']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.checkElementDisplayed(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 184
+10-05-2025 22:00:35 - Information : Starting Verify061_ExitMultipleProjectedYears method
+10-05-2025 22:01:26 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//label[contains(text(),'Exit Year:')]/following::div[@role='button'][1]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 22:01:26 - Exception : Exception occuered in exitMultipleWithCalendarisation actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//label[contains(text(),'Exit Year:')]/following::div[@role='button'][1]"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 22:01:26 - Information : Starting Verify062_ExitMultipleSave method
+10-05-2025 22:02:17 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"css selector","selector":"#rowNumber"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 22:02:17 - Exception : Exception occuered in exitMultipleWithCalendarisation actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#rowNumber"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 22:02:17 - Information : Starting Verify063_ExitMultipleDCFSummaryWithCalendarisation method
+10-05-2025 22:03:09 - Exception : Exception occuered in exitMultipleWithCalendarisation actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 22:03:09 - Information : Starting Verify064_ExitMultipleDCFSummaryWithCalendarisation method
+10-05-2025 22:03:59 - Exception : Exception occuered in exitMultipleWithCalendarisation actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[contains(text(),'Sum of Present Values from Discrete Period')]/preceding-sibling::h2"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass26_0.<fluentWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 465
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.fluentWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 465
+10-05-2025 22:03:59 - Information : Starting Verify65_ExitMultipleWithOutCalendarisationEnding method
+10-05-2025 22:04:51 - Exception : Exception occuered in exitMultipleWithOutCalendarisationMiddle actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Attributes Table']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 22:04:51 - Information : Starting Verify067_ExitMultipleDCFSummaryWithOutCalendarisationEnding method
+10-05-2025 22:05:44 - Exception : Exception occuered in validateSumOfPresentValuesFromDiscretePeriod actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 22:05:44 - Information : Starting Verify068_ExitMultipleWithOutCalendarisationBeginning method
+10-05-2025 22:06:36 - Exception : Exception occuered in exitMultipleWithOutCalendarisationBeginning actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Attributes Table']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 22:06:36 - Information : Starting Verify69_ExitMultipleWithOutCalendarisationBeginning method
+10-05-2025 22:07:28 - Exception : Exception occuered in exitMultipleWithOutCalendarisationBeginning actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='DCF Summary']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 22:07:28 - Information : Starting Verify71_AddLineItems method
+10-05-2025 22:08:25 - Exception : Exception occuered in AddLineItems actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Attributes Table']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 22:08:25 - Information : Starting Verify72_CreatePhaseSet method
+10-05-2025 22:09:17 - Exception : Exception occuered in managePhaseSetValidate actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Manage Phases']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 448
+10-05-2025 22:09:17 - Information : Starting Verify74_AddValuesToFormulas method
+10-05-2025 22:10:08 - Exception : Exception: at clickElement : no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-inputswitch-slider']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+10-05-2025 22:10:08 - Exception : Exception occuered in AddValuesToFormulas actionError in click Element object.
+OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='p-inputswitch-slider']"}
+  (Session info: chrome=136.0.7103.92); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 35
+10-05-2025 22:10:08 - Information : Starting Verify75_DeleteDCF method
+10-05-2025 22:10:10 - Exception : Exception occuered in DeleteDCF actioninvalid session id
+10-05-2025 22:10:10 - Information : Starting Verify76_CreateNewMonthlyDCF method
+10-05-2025 22:10:10 - Exception : Exception occuered in VerifyCreateNewMonthlyDCF actioninvalid session id
+10-05-2025 22:10:10 - Information : Starting Verify77_AddLineItems method
+10-05-2025 22:10:12 - Information : Staringing clickOnAddButton method
+10-05-2025 22:10:15 - Exception : Exception occuered in VerifyAddLineItems actioninvalid session id
+10-05-2025 22:10:15 - Information : Starting Verify78_CreatePhaseSet method
+10-05-2025 22:10:17 - Exception : Exception occuered in VerifyCreatePhaseSet actioninvalid session id
+10-05-2025 22:10:17 - Information : Starting Verify79_MapPhaseSetsAndDefineFormula method
+10-05-2025 22:10:20 - Exception : Exception occuered in VerifyCreatePhaseSet actioninvalid session id
+10-05-2025 22:10:20 - Information : Starting Verify080_RangeAnalysis method
+10-05-2025 22:10:22 - Exception : Exception occuered in VerifyConfigureCashflow actioninvalid session id
+10-05-2025 22:10:22 - Information : Starting Verify80_ConfigureCashflow method
+10-05-2025 22:10:24 - Exception : Exception occuered in VerifyConfigureCashflow actioninvalid session id
+10-05-2025 22:10:24 - Information : Starting Verify82_ConfigureCashflowDiscounting method
+10-05-2025 22:10:26 - Exception : Exception occuered in VerifyConfigureCashflowDiscounting actioninvalid session id
+10-05-2025 22:10:26 - Information : Starting Verify83_ConfigureCashflowDiscountingEndingConventions method
+10-05-2025 22:10:28 - Exception : Exception occuered in VerifyConfigureCashflowDiscountingEndingConventions actioninvalid session id
+10-05-2025 22:10:28 - Information : Starting Verify84_ConfigureCashflowReturnAnalysisKPIs method
+10-05-2025 22:10:30 - Exception : Exception occuered in VerifyConfigureCashflowReturnAnalysisKPIs actioninvalid session id
+10-05-2025 22:10:30 - Information : Starting Verify85_ConfigureCashflowReturnAnalysisKPIsNVP method
+10-05-2025 22:10:30 - Exception : Exception occuered in VerifyConfigureCashflowReturnAnalysisKPIsNVP actioninvalid session id
+10-05-2025 22:10:30 - Information : Starting Verify87_DcfSummaryNpv method
+10-05-2025 22:10:32 - Exception : Exception occuered in VerifyDcfSummaryNpv actioninvalid session id
+10-05-2025 22:10:32 - Information : Starting Verify88_ConfigureCashflowSettings method
+10-05-2025 22:10:34 - Exception : Exception occuered in VerifyConfigureCashflowSettings actioninvalid session id
+10-05-2025 22:10:34 - Information : Starting Verify90_ConfigureCashflowSettingsShowTotalsColumn method
+10-05-2025 22:10:36 - Exception : Exception occuered in VerifyConfigureCashflowSettingsShowTotalsColumn actioninvalid session id
+10-05-2025 22:10:36 - Information : Starting Verify91_SettingsNMF method
+10-05-2025 22:10:38 - Exception : Exception occuered in VerifySettingsNMF actioninvalid session id
+10-05-2025 22:10:38 - Information : Starting Verify92_SettingsShowTotalsColumnSum method
+10-05-2025 22:10:40 - Exception : Exception occuered in VerifySettingsShowTotalsColumnSum actioninvalid session id
+10-05-2025 22:10:40 - Information : Starting Verify93_SettingsShowTotalsColumnAverage method
+10-05-2025 22:10:42 - Exception : Exception occuered in VerifySettingsShowTotalsColumnAverage actioninvalid session id
+10-05-2025 22:10:42 - Information : Starting Verify94_SettingsShowTotalsColumnBlank method
+10-05-2025 22:10:44 - Exception : Exception occuered in VerifySettingsShowTotalsColumnBlank actioninvalid session id
+10-05-2025 22:10:44 - Information : Starting Verify95_TotalsColumnSum method
+10-05-2025 22:10:49 - Exception : Exception occuered in VerifyTotalsColumnSum actioninvalid session id
+10-05-2025 22:10:49 - Information : Starting Verify96_TotalsColumnAverage method
+10-05-2025 22:10:54 - Exception : Exception occuered in VerifyTotalsColumnAverage actioninvalid session id
+10-05-2025 22:10:54 - Information : Starting Verify97_TotalsColumnNMF method
+10-05-2025 22:10:59 - Exception : Exception occuered in VerifyTotalsColumnNMF actioninvalid session id
+10-05-2025 22:10:59 - Information : Starting Verify98_TotalsColumnBlank method
+10-05-2025 22:11:04 - Exception : Exception occuered in VerifyTotalsColumnBlank actioninvalid session id
+10-05-2025 22:11:04 - Information : Starting Verify105_ReturnAnalysisKPIsIrr method
+10-05-2025 22:11:06 - Exception : Exception occuered in VerifyReturnAnalysisKPIsIrr actioninvalid session id
+10-05-2025 22:11:06 - Information : Starting Verify101_IrrAndNpvValuesInDCFSummary method
+10-05-2025 22:11:08 - Exception : Exception occuered in VerifyIrrAndNpvValuesInDCFSummary actioninvalid session id
+10-05-2025 22:11:08 - Information : Starting Verify102_ShrinkPhaseDateRange_AttributesTable method
+10-05-2025 22:11:10 - Exception : Exception occuered in VerifyDcfSummaryNpv actioninvalid session id
+10-05-2025 22:11:10 - Information : Starting Verify104_ShrinkPhaseDateRange_ManagePhases method
+10-05-2025 22:11:12 - Exception : Exception occuered in VerifyDcfSummaryNpv actioninvalid session id
+10-05-2025 22:11:12 - Information : Starting Verify106_IncreasePhaseDateRange_AttributesTable method
+10-05-2025 22:11:14 - Exception : Exception occuered in VerifyDcfSummaryNpv actioninvalid session id
+10-05-2025 22:11:14 - Information : Starting Verify108_IncreasePhaseDateRange_ManagePhases method
+10-05-2025 22:11:16 - Exception : Exception occuered in VerifyDcfSummaryNpv actioninvalid session id
+10-05-2025 22:11:16 - Information : Starting Verify109_RangeAnalysis method
+10-05-2025 22:11:16 - Exception : Exception occuered in VerifyRangeAnalysis actioninvalid session id
+10-05-2025 22:11:16 - Information : Starting Verify110_RangeAnalysis_RangeParameterHeaders method
+10-05-2025 22:11:16 - Exception : Exception occuered in VerifyRangeAnalysis actioninvalid session id
+10-05-2025 22:11:16 - Information : Starting Verify111_RangeAnalysis_RangeParameterTableValues method
+10-05-2025 22:11:16 - Exception : Exception occuered in VerifyRangeAnalysis actioninvalid session id
+10-05-2025 22:11:16 - Information : Starting Verify112_RangeAnalysis_DiscountRateValue method
+10-05-2025 22:11:18 - Exception : Exception occuered in VerifyRangeAnalysisDiscountRateValue actioninvalid session id
+10-05-2025 22:11:18 - Information : Starting Verify112_RangeAnalysis_DiscountRateValue method
+10-05-2025 22:11:20 - Exception : Exception occuered in VerifyRangeAnalysisDiscountRateValue actioninvalid session id
+10-05-2025 22:11:20 - Information : Starting Verify120_RangeAnalysisConcludedTenPercentageVariation method
+10-05-2025 22:11:22 - Exception : Exception occuered in VerifyRangeAnalysisConcludedTenPercentageVariation actioninvalid session id
+10-05-2025 22:11:22 - Information : Starting Verify121_RangeAnalysisConcludedCustomVariation method
+10-05-2025 22:11:24 - Exception : Exception occuered in VerifyRangeAnalysisConcludedCustomVariation actioninvalid session id
+10-05-2025 22:11:24 - Information : Starting Verify123_ValueConclusionToaster method
+10-05-2025 22:11:26 - Exception : Exception occuered in VerifyValueConclusion actioninvalid session id
+10-05-2025 22:11:26 - Information : Starting Verify124_ValueConclusion method
+10-05-2025 22:11:26 - Exception : Exception occuered in VerifyValueConclusion actioninvalid session id
+10-05-2025 22:11:26 - Information : Starting Verify125_DeleteDCF method
+10-05-2025 22:11:28 - Exception : Exception occuered in VerifyDeleteDCF actioninvalid session id
+10-05-2025 22:11:28 - Information : Starting Verify127_DefaultName method
+10-05-2025 22:11:28 - Exception : Exception occuered in VerifyDefaultName actioninvalid session id
+10-05-2025 22:11:28 - Information : Starting Verify128_CreatePhaseSet method
+10-05-2025 22:11:33 - Exception : Exception occuered in VerfyCreatePhaseSet actioninvalid session id
+10-05-2025 22:11:33 - Information : Starting Verify129_ConfigurePhaseFormulas method
+10-05-2025 22:11:35 - Exception : Exception occuered in VerfyConfigurePhaseFormulas actioninvalid session id
+10-05-2025 22:11:35 - Information : Starting Verify130_CreateMonthlyDcfDefaultName method
+10-05-2025 22:11:37 - Exception : Exception occuered in VerifyCreateMonthlyDcfDefaultName actioninvalid session id
+10-05-2025 22:11:37 - Information : Starting Verify1_DeleteDCF method
+10-05-2025 22:11:38 - Exception : Exception occuered in VerifyDeleteDCF actioninvalid session id
+10-05-2025 22:11:38 - Information : Copy test report... 

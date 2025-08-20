@@ -1,0 +1,86 @@
+﻿{
+    "Env": "dev",
+    /* "MktgUrl": "https://aiplatform-eut.73strings.com/",
+  //"MktgUrl": "https://aiplatform-uat.73strings.com/#/auth",
+  //"MktgUrl": "https://aiplatform-preprod.73strings.com/"
+  //"UserName": "PravardhuiniUAT@mailinator.com",
+  "Password": "Pravu@123",
+  "Username": "pravardhini.bonthala@73testorg.com",
+  //"UserName1": "sampath@mailinator.com",
+  "UserName1": "sampath.mudusu@73testorg.com",
+  "Password1": "Sam@1411",
+  //"UserName2": "manthan.automation@mailinator.com",
+  //"Password2": "WFFRYml4U0FN12",
+  "UserName2": "manthan.dalwadi@73testorg.com",
+  "Password2": "iR$2eiG!iR$2eiG!",*/
+    
+  ////EUT
+  //"MktgUrl": "https://aiplatform-eut.73strings.com/",
+  //"Password": "Automation@23",
+  //"Username": "admin@gxautomation.com",
+  //"UserName1": "admin@gxautomation.com",
+  //"Password1": "Automation@23",
+  //"UserName2": "admin@gxautomation.com",
+  //"Password2": "Automation@23",
+
+    //US1
+
+    //"MktgUrl": "https://aiplatform-us.73strings.com/",
+    //"Password": "GxAm1009T",
+    //"Username": "admin@gxautomation.com",
+    //"UserName1": "admin@gxautomation.com",
+    //"Password1": "GxAm1009T",
+    //"UserName2": "admin@gxautomation.com",
+    //"Password2": "GxAm1009T", 
+
+    //"Euprod",
+
+    //"MktgUrl": "https://aiplatform.73strings.com/",
+    //"Password": "HoVa6765Y",
+    //"Username": "admin@gxautomation.com",
+    //"UserName1": "admin@gxautomation.com",
+    //"Password1": "HoVa6765Y",
+    //"UserName2": "admin@gxautomation.com",
+    //"Password2": "HoVa6765Y",
+    //US2
+
+    //"MktgUrl": "https://aiplatform-usa.73strings.com/",
+    //"Password": "Nova6478D",
+    //"Username": "admin@gxautomation.com",
+    //"UserName1": "admin@gxautomation.com",
+    //"Password1": "Nova6478D",
+    //"UserName2": "admin@gxautomation.com",
+    //"Password2": "Nova6478D",
+
+    //Accord UAT
+    //"MktgUrl": "https://uat.73strings.ai/",
+    //"UserName2": "admin@gxautomation.com",
+    //"Password2": "cX!8gWP9!7(@BNah",
+
+    //uat
+    "MktgUrl": "https://aiplatform-uat.73strings.com/",
+    "Password": "WFFRYml4U0FN12",
+    "Username": "manthan.automation@mailinator.com",
+    "UserName1": "manthan.automation@mailinator.com",
+    "Password1": "WFFRYml4U0FN12",
+    "UserName2": "manthan.automation@mailinator.com",
+    "Password2": "WFFRYml4U0FN12",
+
+    "filePath": "\\Tests\\MonitorTests\\Data\\True up 1 4.xlsx",
+    "logoPath": "\\Tests\\MonitorTests\\Data\\logo.jpeg",
+    "versionComparisionfilePath": "\\Tests\\MonitorTests\\Data\\version comparisionA 1.xlsx",
+    "generaldetailsfilePath": "\\Tests\\MonitorTests\\Data\\General Details Template.xlsx",
+    "excelFilePath": "\\Tests\\MonitorTests\\Data\\Colgate_2019_AR_Excel_Financials.xlsx",
+    "excelOverridenFilePath": "\\Tests\\MonitorTests\\Data\\Colgate_2019_AR_Excel_Financials2.xlsx",
+    "trueUpFilePath": "\\Tests\\MonitorTests\\Data\\True up 1 4 1.xlsx",
+    "trueUpOverridenFilePath": "\\Tests\\MonitorTests\\Data\\True up 1 4 2.xlsx",
+    "annualReportHistoric": "\\Tests\\MonitorTests\\Data\\Annual Report_Historic 7.xlsx",
+    "annualReportProjected": "\\Tests\\MonitorTests\\Data\\Annual Report_Projected 6.xlsx",
+    "quarterlyReportQ1": "\\Tests\\MonitorTests\\Data\\Quarterly Report_Q1 2022 5 (1).xlsx",
+    "quarterlyReportQ2": "\\Tests\\MonitorTests\\Data\\Quarterly Report_Q2 2022 5.xlsx",
+    "quarterlyReportQ3": "\\Tests\\MonitorTests\\Data\\Quarterly Report_Q3 2022 6.xlsx",
+    "quarterlyReportQ4": "\\Tests\\MonitorTests\\Data\\Quarterly Report_Q4 2022 6.xlsx",
+    "trueUpOverriden2FilePath": "\\Tests\\MonitorTests\\Data\\True up 1 4 3.xlsx",
+    "aggregatedAttributeFilePath": "\\Tests\\MonitorTests\\Data\\Aggregated attributes.xlsx",
+    "CDCFexcelFilePath": "\\Tests\\CDCFTests\\Data\\financialdata.xlsx"
+}

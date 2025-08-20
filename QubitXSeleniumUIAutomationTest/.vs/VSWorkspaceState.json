@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\QubitXSeleniumUIAutomationTest",
+    "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest",
+    "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Logs",
+    "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\PageObjects",
+    "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\PageObjects\\CDCFPages",
+    "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests",
+    "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests",
+    "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests",
+    "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests\\CDCFTests"
+  ],
+  "SelectedNode": "\\QubitXSeleniumUIAutomationTest\\QubitXSeleniumUIAutomationTest\\Tests\\EquityTests\\CDCFTests\\CDCFTests\\PartialPeriodTest.cs",
+  "PreviewInSolutionExplorer": false
+}

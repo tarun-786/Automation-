@@ -1,0 +1,259 @@
+08-06-2025 22:10:12 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+08-06-2025 22:10:19 - Information : Starting initApplication
+08-06-2025 22:11:02 - Information : Ending initApplication
+08-06-2025 22:11:02 - Information : Starting Verify001_AuditTrailTabInRolloveredCompany
+08-06-2025 22:11:43 - Information : Ending AuditTrailTabInRolloveredCompany method
+08-06-2025 22:11:43 - Information : Starting  Verify002_ValidateFileIcon
+08-06-2025 22:11:50 - Exception : Exception occuered in ValidateFileIcon actionError in validateText.
+NUnit.Framework.AssertionException:   Expected: True
+  But was:  False
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.True(Boolean condition)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTrue(IWebDriver driver, Boolean actual, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 384
+08-06-2025 22:11:50 - Information : Starting  Verify003_ValidateQusMarkIconProperties
+08-06-2025 22:11:55 - Information : Ending ValidateQusMarkIconProperties method
+08-06-2025 22:11:55 - Information : Starting  Verify004_ValidateSaveButton
+08-06-2025 22:11:56 - Information : Ending ValidateSaveButton method
+08-06-2025 22:11:56 - Information : Starting  Verify005_VerifyValuationSummaryWithStandardIncomeApproach
+08-06-2025 22:11:58 - Information : EndingVerifyValuationSummaryWithStandardIncomeApproach method
+08-06-2025 22:11:59 - Information : Copy test report... 
+08-06-2025 23:16:50 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+08-06-2025 23:17:00 - Information : Starting initApplication
+08-06-2025 23:17:42 - Information : Ending initApplication
+08-06-2025 23:17:42 - Information : Starting Verify001_AuditTrailTabInRolloveredCompany
+08-06-2025 23:18:24 - Information : Ending AuditTrailTabInRolloveredCompany method
+08-06-2025 23:18:24 - Information : Starting  Verify002_ValidateFileIcon
+08-06-2025 23:18:52 - Exception : Exception occuered in ValidateFileIcon actionError in validateText.
+NUnit.Framework.AssertionException:   Expected: True
+  But was:  False
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.True(Boolean condition)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTrue(IWebDriver driver, Boolean actual, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 384
+08-06-2025 23:18:52 - Information : Starting  Verify003_ValidateQusMarkIconProperties
+08-06-2025 23:18:56 - Information : Ending ValidateQusMarkIconProperties method
+08-06-2025 23:18:56 - Information : Starting  Verify004_ValidateSaveButton
+08-06-2025 23:18:57 - Information : Ending ValidateSaveButton method
+08-06-2025 23:18:57 - Information : Starting  Verify005_VerifyValuationSummaryWithStandardIncomeApproach
+08-06-2025 23:18:58 - Exception : Exception occuered in VVerifyValuationSummaryWithStandardIncomeApproach actionError in validateText.
+NUnit.Framework.AssertionException:   Expected and actual are both <System.Collections.Generic.List`1[System.String]> with 5 elements
+  Values differ at index [4]
+  Expected string length 18 but was 0. Strings differ at index 0.
+  Expected: "                  "
+  But was:  <string.Empty>
+  -----------^
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.AreEqual(Object expected, Object actual)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTextEquals(IWebDriver driver, List`1 actual, List`1 expected) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 490
+08-06-2025 23:18:58 - Information : Starting  Verify006_VerifyValuationSummaryWithAdvancedIncomeApproach
+08-06-2025 23:19:49 - Exception : Exception occuered in VVerifyValuationSummaryWithAdvancedIncomeApproach actionError in click Element object.
+OpenQA.Selenium.WebDriverTimeoutException: Timed out after 45 seconds
+ ---> OpenQA.Selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"(//span[contains(text(),'ok')])[last()]"}
+  (Session info: chrome=137.0.7151.69); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.Execute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.FindElement(String mechanism, String value)
+   at OpenQA.Selenium.By.<.ctor>b__11_0(ISearchContext context)
+   at OpenQA.Selenium.By.FindElement(ISearchContext context)
+   at OpenQA.Selenium.WebDriver.FindElement(By by)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.<>c__DisplayClass25_0.<explicitWaitByVisibility>b__0(IWebDriver driver) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   --- End of inner exception stack trace ---
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.ThrowTimeoutException(String exceptionMessage, Exception lastException)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition, CancellationToken token)
+   at OpenQA.Selenium.Support.UI.DefaultWait`1.Until[TResult](Func`2 condition)
+   at QubitXSeleniumUIAutomationTest.CommonUtils.explicitWaitByVisibility(IWebDriver driver, By element) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 450
+08-06-2025 23:19:50 - Information : Copy test report... 
+08-06-2025 23:31:06 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+08-06-2025 23:31:10 - Information : Starting initApplication
+08-06-2025 23:31:52 - Information : Ending initApplication
+08-06-2025 23:31:52 - Information : Starting Verify001_AuditTrailTabInRolloveredCompany
+08-06-2025 23:32:30 - Information : Ending AuditTrailTabInRolloveredCompany method
+08-06-2025 23:32:30 - Information : Starting  Verify002_ValidateFileIcon
+08-06-2025 23:32:58 - Exception : Exception occuered in ValidateFileIcon actionError in validateText.
+NUnit.Framework.AssertionException:   Expected: True
+  But was:  False
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.True(Boolean condition)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTrue(IWebDriver driver, Boolean actual, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 384
+08-06-2025 23:32:58 - Information : Starting  Verify003_ValidateQusMarkIconProperties
+08-06-2025 23:33:01 - Information : Ending ValidateQusMarkIconProperties method
+08-06-2025 23:33:01 - Information : Starting  Verify004_ValidateSaveButton
+08-06-2025 23:33:02 - Information : Ending ValidateSaveButton method
+08-06-2025 23:33:02 - Information : Starting  Verify005_VerifyValuationSummaryWithStandardIncomeApproach
+08-06-2025 23:33:03 - Information : EndingVerifyValuationSummaryWithStandardIncomeApproach method
+08-06-2025 23:33:03 - Information : Starting  Verify006_VerifyValuationSummaryWithAdvancedIncomeApproach
+08-06-2025 23:33:35 - Information : EndingVerifyValuationSummaryWithAdvancedIncomeApproach method
+08-06-2025 23:33:35 - Information : Copy test report... 
+08-06-2025 23:37:54 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+08-06-2025 23:37:56 - Information : Starting initApplication
+08-06-2025 23:38:14 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+08-06-2025 23:38:18 - Information : Starting initApplication
+08-06-2025 23:38:59 - Information : Ending initApplication
+08-06-2025 23:38:59 - Information : Starting Verify001_AuditTrailTabInRolloveredCompany
+08-06-2025 23:39:39 - Information : Ending AuditTrailTabInRolloveredCompany method
+08-06-2025 23:39:39 - Information : Starting  Verify002_ValidateFileIcon
+08-06-2025 23:40:11 - Exception : Exception occuered in ValidateFileIcon actionError in validateText.
+NUnit.Framework.AssertionException:   Expected: True
+  But was:  False
+
+   at NUnit.Framework.Assert.ReportFailure(String message)
+   at NUnit.Framework.Assert.ReportFailure(ConstraintResult result, String message, Object[] args)
+   at NUnit.Framework.Assert.That[TActual](TActual actual, IResolveConstraint expression, String message, Object[] args)
+   at NUnit.Framework.Assert.True(Boolean condition)
+   at QubitXSeleniumUIAutomationTest.Verification.validateTrue(IWebDriver driver, Boolean actual, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\Verification.cs:line 384
+08-06-2025 23:40:11 - Information : Starting  Verify003_ValidateQusMarkIconProperties
+08-06-2025 23:40:15 - Information : Ending ValidateQusMarkIconProperties method
+08-06-2025 23:40:15 - Information : Starting  Verify004_ValidateSaveButton
+08-06-2025 23:40:17 - Information : Ending ValidateSaveButton method
+08-06-2025 23:40:17 - Information : Starting  Verify005_VerifyValuationSummaryWithStandardIncomeApproach
+08-06-2025 23:40:18 - Information : EndingVerifyValuationSummaryWithStandardIncomeApproach method
+08-06-2025 23:40:18 - Information : Starting  Verify006_VerifyValuationSummaryWithAdvancedIncomeApproach
+08-06-2025 23:40:50 - Information : EndingVerifyValuationSummaryWithAdvancedIncomeApproach method
+08-06-2025 23:40:50 - Information : Copy test report... 
+08-06-2025 23:44:47 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+08-06-2025 23:44:51 - Information : Starting initApplication
+08-06-2025 23:45:33 - Information : Ending initApplication
+08-06-2025 23:45:33 - Information : Starting Verify01_PathToCreateDcf method
+08-06-2025 23:47:18 - Information : Ending VerifyDcfDateValidation method
+08-06-2025 23:47:18 - Information : Starting Verify02_CreateDcfDateValidation method
+08-06-2025 23:48:08 - Information : Starting clickOnCreateANewDCFButton
+08-06-2025 23:48:08 - Information : Starting switch to window
+08-06-2025 23:48:09 - Information : Ending switch to window
+08-06-2025 23:48:15 - Information : ++++++++++++++2018
+08-06-2025 23:48:15 - Information : ------------------------------------Annual
+08-06-2025 23:48:18 - Information : Starting icnStartDateCalender
+08-06-2025 23:48:18 - Information : Starting icnStartDateCalender 2
+08-06-2025 23:48:21 - Information : Starting icnStartDateCalender 3
+08-06-2025 23:48:23 - Information : Starting icnStartDateCalender 4
+08-06-2025 23:48:25 - Information : Ending VerifyDcfDateValidation method
+08-06-2025 23:48:25 - Information : Starting Verify03_CreateDcfLifeOfProjectValidation method
+08-06-2025 23:48:26 - Information : Starting icnStartDateCalender
+08-06-2025 23:48:26 - Information : Starting icnStartDateCalender 2
+08-06-2025 23:48:28 - Information : Starting icnStartDateCalender 3
+08-06-2025 23:48:30 - Information : Starting icnStartDateCalender 4
+08-06-2025 23:48:43 - Information : Ending CreateDcfLifeOfProjectValidation method
+08-06-2025 23:48:43 - Information : Starting Verify04_CreateDcfEndYearValidation method
+08-06-2025 23:48:46 - Information : Starting icnEndDateCalender
+08-06-2025 23:48:53 - Information : Ending CreateDcfEndYearValidation method
+08-06-2025 23:48:53 - Information : Starting Verify05_CreateDcfCurrencyUnitValidation method
+08-06-2025 23:48:54 - Information : Ending CreateDcfCurrencyUnitValidation method
+08-06-2025 23:48:54 - Information : Starting Verify06_CreateDcfYearHeaderValidation method
+08-06-2025 23:49:05 - Information : ++++++++++++++++++++++++++++++++++++++++++++++2018
+08-06-2025 23:49:05 - Information : ##############################################2018
+08-06-2025 23:49:05 - Information : Ending CreateDcfYearHeaderValidation method
+08-06-2025 23:49:05 - Information : Starting Verify07_AddFirstLineItem method
+08-06-2025 23:49:16 - Information : Ending addLineItems method
+08-06-2025 23:49:16 - Information : Starting Verify08_AddLineItems method
+08-06-2025 23:49:51 - Information : Ending addLineItems method
+08-06-2025 23:49:51 - Information : Starting Verify09_DeleteRowItemValidate method
+08-06-2025 23:49:54 - Information : Ending DeleteRowItemValidate method
+08-06-2025 23:49:54 - Information : Starting Verify010_AttributeTable_DeleteLineItem method
+08-06-2025 23:50:00 - Information : closes
+08-06-2025 23:50:59 - Information : Ending deleteLineItem method
+08-06-2025 23:50:59 - Information : Starting Verify11_DragDropLineItem method
+08-06-2025 23:51:04 - Information : Starting dragFirstLineItem method
+08-06-2025 23:51:10 - Information : Ending dragFirstLineItem method
+08-06-2025 23:51:16 - Information : Ending dragDropLineItem method
+08-06-2025 23:51:16 - Information : Starting Verify12_UpdateLineItemName method
+08-06-2025 23:51:30 - Information : Ending updateLineItem method
+08-06-2025 23:51:30 - Information : Starting Verify13_UpdateLineItemValue method
+08-06-2025 23:51:41 - Information : Ending updateLineItemValue method
+08-06-2025 23:51:41 - Information : Starting Verify14_FullyBuiltDiscounting method
+08-06-2025 23:52:45 - Exception : Exception occuered in fullyBuiltDiscounting actionElement with locator By.XPath: (//span[@class='p-button-label ng-star-inserted'][text()='Configure Cashflow'])[1] was not clickable after 60 seconds.
+08-06-2025 23:52:45 - Information : Starting Verify15_DcfSummaryFullyBuiltDiscount method
+08-06-2025 23:52:51 - Exception : Exception: at clickElement : element click intercepted: Element <span _ngcontent-ng-c1514918939="" class="tab_header_title ng-star-inserted">...</span> is not clickable at point (256, 175). Other element would receive the click: <div class="p-component-overlay p-sidebar-mask p-component-overlay-enter ng-tns-c4029148367-2"></div>
+  (Session info: chrome=137.0.7151.69)
+08-06-2025 23:52:51 - Exception : Exception occuered in dcfSummaryFullyBuiltDiscount actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span _ngcontent-ng-c1514918939="" class="tab_header_title ng-star-inserted">...</span> is not clickable at point (256, 175). Other element would receive the click: <div class="p-component-overlay p-sidebar-mask p-component-overlay-enter ng-tns-c4029148367-2"></div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+08-06-2025 23:52:51 - Information : Starting Verify16_FlatDiscountRateMiddleConvention method
+08-06-2025 23:52:53 - Exception : Exception: at clickElement : element click intercepted: Element <span _ngcontent-ng-c1514918939="" class="tab_header_title ng-star-inserted">...</span> is not clickable at point (103, 175). Other element would receive the click: <div class="p-component-overlay p-sidebar-mask p-component-overlay-enter ng-tns-c4029148367-2"></div>
+  (Session info: chrome=137.0.7151.69)
+08-06-2025 23:52:53 - Exception : Exception occuered in flatDiscountRateMiddleConvention actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span _ngcontent-ng-c1514918939="" class="tab_header_title ng-star-inserted">...</span> is not clickable at point (103, 175). Other element would receive the click: <div class="p-component-overlay p-sidebar-mask p-component-overlay-enter ng-tns-c4029148367-2"></div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+08-06-2025 23:52:53 - Information : Starting Verify17_DcfSummaryFlatDiscountMiddleYear method
+08-06-2025 23:53:01 - Exception : Exception: at clickElement : element click intercepted: Element <span _ngcontent-ng-c1514918939="" class="tab_header_title ng-star-inserted">...</span> is not clickable at point (256, 175). Other element would receive the click: <div class="p-component-overlay p-sidebar-mask p-component-overlay-enter ng-tns-c4029148367-2"></div>
+  (Session info: chrome=137.0.7151.69)
+08-06-2025 23:53:01 - Exception : Exception occuered in dcfSummaryFlatDiscountMiddleYear actionError in click Element object.
+OpenQA.Selenium.ElementClickInterceptedException: element click intercepted: Element <span _ngcontent-ng-c1514918939="" class="tab_header_title ng-star-inserted">...</span> is not clickable at point (256, 175). Other element would receive the click: <div class="p-component-overlay p-sidebar-mask p-component-overlay-enter ng-tns-c4029148367-2"></div>
+  (Session info: chrome=137.0.7151.69)
+   at OpenQA.Selenium.WebDriver.UnpackAndThrowOnError(Response errorResponse, String commandToExecute)
+   at OpenQA.Selenium.WebDriver.ExecuteAsync(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebDriver.InternalExecute(String driverCommandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Execute(String commandToExecute, Dictionary`2 parameters)
+   at OpenQA.Selenium.WebElement.Click()
+   at QubitXSeleniumUIAutomationTest.CommonUtils.clickElement(IWebDriver driver, By element, String stepDescription) in C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\CommonUtilities\CommonUtils.cs:line 37
+08-06-2025 23:53:01 - Information : Starting Verify18_FlatDiscountRateBeginningConvention method
+08-06-2025 23:53:08 - Information : Base ************Project Directory: C:\Users\TarunGarg\Desktop\QubitXSeleniumUIAutomationTest-Updated\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\QubitXSeleniumUIAutomationTest\
+08-06-2025 23:53:12 - Information : Starting initApplication
+08-06-2025 23:53:54 - Information : Ending initApplication
+08-06-2025 23:53:54 - Information : Starting Verify01_PathToCreateDcf method
+08-06-2025 23:55:39 - Information : Ending VerifyDcfDateValidation method
+08-06-2025 23:55:39 - Information : Starting Verify02_CreateDcfDateValidation method
+08-06-2025 23:56:29 - Information : Starting clickOnCreateANewDCFButton
+08-06-2025 23:56:29 - Information : Starting switch to window
+08-06-2025 23:56:29 - Information : Ending switch to window
+08-06-2025 23:56:35 - Information : ++++++++++++++2018
+08-06-2025 23:56:35 - Information : ------------------------------------Annual
+08-06-2025 23:56:39 - Information : Starting icnStartDateCalender
+08-06-2025 23:56:39 - Information : Starting icnStartDateCalender 2
+08-06-2025 23:56:41 - Information : Starting icnStartDateCalender 3
+08-06-2025 23:56:43 - Information : Starting icnStartDateCalender 4
+08-06-2025 23:56:45 - Information : Ending VerifyDcfDateValidation method
+08-06-2025 23:56:45 - Information : Starting Verify03_CreateDcfLifeOfProjectValidation method
+08-06-2025 23:56:46 - Information : Starting icnStartDateCalender
+08-06-2025 23:56:47 - Information : Starting icnStartDateCalender 2
+08-06-2025 23:56:49 - Information : Starting icnStartDateCalender 3
+08-06-2025 23:56:51 - Information : Starting icnStartDateCalender 4
+08-06-2025 23:57:03 - Information : Ending CreateDcfLifeOfProjectValidation method
+08-06-2025 23:57:03 - Information : Starting Verify04_CreateDcfEndYearValidation method
+08-06-2025 23:57:06 - Information : Starting icnEndDateCalender
+08-06-2025 23:57:13 - Information : Ending CreateDcfEndYearValidation method
+08-06-2025 23:57:13 - Information : Starting Verify05_CreateDcfCurrencyUnitValidation method
+08-06-2025 23:57:15 - Information : Ending CreateDcfCurrencyUnitValidation method
+08-06-2025 23:57:15 - Information : Starting Verify06_CreateDcfYearHeaderValidation method
+08-06-2025 23:57:26 - Information : ++++++++++++++++++++++++++++++++++++++++++++++2018
+08-06-2025 23:57:26 - Information : ##############################################2018
+08-06-2025 23:57:26 - Information : Ending CreateDcfYearHeaderValidation method
+08-06-2025 23:57:26 - Information : Starting Verify07_AddFirstLineItem method
+08-06-2025 23:57:37 - Information : Ending addLineItems method
+08-06-2025 23:57:37 - Information : Starting Verify08_AddLineItems method
+08-06-2025 23:58:13 - Information : Ending addLineItems method
+08-06-2025 23:58:13 - Information : Starting Verify09_DeleteRowItemValidate method
+08-06-2025 23:58:16 - Information : Ending DeleteRowItemValidate method
+08-06-2025 23:58:16 - Information : Starting Verify010_AttributeTable_DeleteLineItem method
+08-06-2025 23:58:22 - Information : closes
+08-06-2025 23:59:21 - Information : Ending deleteLineItem method
+08-06-2025 23:59:21 - Information : Starting Verify11_DragDropLineItem method
+08-06-2025 23:59:26 - Information : Starting dragFirstLineItem method
+08-06-2025 23:59:33 - Information : Ending dragFirstLineItem method
+08-06-2025 23:59:39 - Information : Ending dragDropLineItem method
+08-06-2025 23:59:39 - Information : Starting Verify12_UpdateLineItemName method
+08-06-2025 23:59:53 - Information : Ending updateLineItem method
+08-06-2025 23:59:53 - Information : Starting Verify13_UpdateLineItemValue method
